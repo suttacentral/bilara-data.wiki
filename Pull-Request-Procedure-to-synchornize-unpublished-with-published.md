@@ -16,10 +16,12 @@ Now create a pull request from `new-branch-name` to `unpublished`
 
 ## A note on cherry-pick
 
-The cherry pick command above assumes that "Squash and Merge"  was used, and no new commit was created. If "rebase and merge" was used on a PR containing multiple commits, you will need to cherry pick all the commits. The easiest way to do this is probably using git-gui, but you can also try using a command like:
+Due to how git works, the command `git cherry-pick published` does not, as you might expect, cherry pick every commit in the published branch, it only picks the commit that `published` branch points to (the latest commit).
+
+As such the cherry pick command used above assumes that "Squash and Merge"  was used so a single commit encompasses all the changes. If "rebase and merge" was used on a PR containing multiple commits, you will need to cherry pick all the commits. The easiest way to do this is probably using git-gui, but you can also try using a command that picks a range of commits:
 ```
 git cherry-pick published~5^..published
 ```
 Replacing '5' with the number of commits.
 
-Using git-gui can be a good idea if it has been complicated.
+Using git-gui can be a good idea if it has been complicated by new commits being added in the meantime.
