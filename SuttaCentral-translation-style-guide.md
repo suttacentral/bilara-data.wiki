@@ -63,4 +63,5 @@ Following are the conventions for English. Conventions for quote marks, dashes, 
     - _underscore_ indicates a quoted word in another language, typically Pali.
     - *asterisk* indicates emphasis (italics).
     - **double asterisk** indicates strong emphasis (You don't want to use this.)
+- Never include any artefacts in your translation such as line breaks, Word or other document formatting, HTML, or anything else. Just the text.
 
