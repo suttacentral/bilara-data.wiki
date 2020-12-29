@@ -39,7 +39,7 @@ Such text must also be added to `publication.json` but the metadata requirements
 - **Show translators the Bilara webapp and ensure they know how to use it.**
 - **Explain the publication process.**
 - **Introduce them to Discourse or other means of communicating.**
-- **Explain SuttaCentral’s style guide for things like punctuation, Unicode, and so on.**
+- **Explain [SuttaCentral’s style guide](https://github.com/suttacentral/bilara-data/wiki/SuttaCentral-translation-style-guide) for things like punctuation, Unicode, and so on.**
 - As a matter of policy, no-one except Bhante Sujato should hand edit text files in bilara-data. 
 - If translators notice any errors or issues with the root texts or other translations, they should let us know.
 
