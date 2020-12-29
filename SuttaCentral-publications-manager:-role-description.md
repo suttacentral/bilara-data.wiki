@@ -28,6 +28,12 @@ You can see such text on Bilara under eg. `name` (= tiles of texts, chapters, an
 
 Such text must also be added to `publication.json` but the metadata requirements are much simpler. We basically just need to know the name and the content. Obviously translating such materials is simpler and requires less experience than translating Suttas.
 
+## Maintain `publication.json`
+
+- **Get accurate and complete information from each translator and ensure that `publication.json` is filled in.**
+- Update it when necessary.
+- Introduce new fields if necessary (in consultation with Bhante Sujato).
+
 ## Induct translators
 
 - **Show translators the Bilara webapp and ensure they know how to use it.**
@@ -40,12 +46,6 @@ Such text must also be added to `publication.json` but the metadata requirements
 ## Monitor the state of projects
 
 It is the nature of volunteer projects that the initial enthusiasm is often hard to follow through. The state of progress should therefore be monitored, and check in with translators who have been absent, see if they are still interested, and offer support if needed. For example, we may be able to reach out to our contacts to find someone to assist or take over a job that has proven too much for the originator.
-
-## Maintain `publication.json`
-
-- **Get accurate and complete information from each translator and ensure that `publication.json` is filled in.**
-- Update it when necessary.
-- Introduce new fields if necessary (in consultation with Bhante Sujato).
 
 ## Reviewing publication pull requests
 
