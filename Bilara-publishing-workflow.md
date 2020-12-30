@@ -2,7 +2,7 @@ The following defines the process of making and publishing a translation on Bila
 
 Step|Description|Who is responsible
 -|-|-
-1|The translator is given write access to the `bilara-data` GitHub repository. This allows the Bilara translation app to communicate with GitHub's workflows, which maintain version control of texts and their publication to SuttaCentral.|Suttacentral admin
+1|The translator is given write access to the `bilara-data` GitHub repository. This allows the Bilara translation app to communicate with GitHub's workflows, which maintain version control of texts and their publication to SuttaCentral.|Publications manager
 2|The translator's project is defined in `publication.json`. This provides attribution for their translations on SuttaCentral when they are published.|Publications manager
 3|The translator logs into the [Bilara translation app](https://bilara.suttacentral.net/), navigates to their project (indicated by the bolded folder name) and begins translating.|Translator
 4|When the translator enters any translation field, the translation is saved and automatically pushed to the `unpublished` branch of the `bilara-data` repository for safe keeping.|Translator
