@@ -32,7 +32,7 @@ I recommend avoiding using any Pali or Sanskrit words in your translation. It is
 
 ### Accuracy
 
-While there is no one correct way to translate a text, there are many incorrect ways. Not everything is a matter of opinion, and your choices must be informed by the facts. If you are not an expert in Pali or other original languages, defer to the opinions of experts. 
+While there is no one correct way to translate a text, there are many incorrect ways. Not everything is a matter of opinion, and your choices must be informed by the facts. If you are not an expert in Pali or other original languages, you must defer to the opinions of experts. 
 
 Generally speaking, each generation of translators has the benefit of previous translations, so they get better over time. If you see contradictions between translations, this is often because the later translator has access to more knowledge. So avoid making an "average" of different translations. If you are unsure, ask.
 
