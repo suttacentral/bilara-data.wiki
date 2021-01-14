@@ -15,12 +15,12 @@ Once you have contacted SuttaCentral and discussed the texts you wish to transla
 ## Working in Bilara
 ### Logging in
 * Log into Bilara at [https://bilara.suttacentral.net/](https://bilara.suttacentral.net/)
-* The first time, you will be prompted for your GitHub account details
-* Next time you return, you will be automatically authenticated
+* The first time you will be prompted for your GitHub account details
+* The next time you log in you will be automatically authenticated
 ### The home page
-* Take a moment to read the **How to** (top left)
-* Choose your preferred theme from the drop-down menu at the bottom of the home page (e.g. mara for dark mode)
-* Click the **bolded** folder names to navigate to your project
+* On Bilara's home page, take a moment to read the **How to** (top left)
+* Choose your preferred theme from the drop-down menu at the bottom of the page (e.g. *mara* for dark mode)
+* Click the **bolded** folder names to navigate to your project(s)
 
 [[images/home-sujato.png]]
 * Select the translation you wish to work on
@@ -28,16 +28,24 @@ Once you have contacted SuttaCentral and discussed the texts you wish to transla
 [[images/select-translation.png]]
 ### Your workspace
 * The root text and translation are displayed side-by-side
-
-[[images/translation-workspace.png]]
 * Click in the translation column to start editing
-* The _Translation Memory_ will automatically display suggestions
-* Click a suggestion to use it, and/or modify as needed
+* The *Translation Memory* will automatically display suggestions
+* Click a suggestion to use it, and modify as needed
+* *Enter* to save the entry and proceed to the next row (a **green tick** will appear confirming the entry has been saved)
 
 [[images/TM-select.png]]
-* Enter/Return to save the entry, and proceed to the next row (a green arrow will be displayed confirming save)
 ### Customising your workspace
-### Find and Replace
+* Click the button (see screenshot) to add columns to your workspace e.g. comments, references, other translations
+* Rearrange the order of columns by clicking and dragging the column headings
+
+[[images/add-columns.png]]
+### Search, find, and replace
+* Use the search tool to find all of the matching words in your project
+
+[[images/search-find.png]]
+* If you wish to replace a word, enter the replacement word, then select `REPLACE` in the results where needed 
+
+[[images/search-replace.png]]
 ### Requesting peer review
 ### Publishing translations
 ### Updating published translations
