@@ -47,5 +47,20 @@ Once you have contacted SuttaCentral and discussed the texts you wish to transla
 
 [[images/search-replace.png]]
 ### Requesting peer review
+The SuttaCentral community is here to help! If you are seeking a peer to review your work in progress, contact *[who, how]*
 ### Publishing translations
+* *Note: The `PUBLISH` button will appear on the home page next to your project as soon as you begin a translation (regardless of the percentage completed)*
+* **Only click `PUBLISH` when your work has been peer-reviewed, or you are satisfied it is completed**
+* A dialog will be displayed confirming your request to move your translation to the `published` branch of `bilara-data`
+* The SuttaCentral publications manager will do a final check of the publication details before it is accepted and published to SuttaCentral
+
+[[images/publish.png]]
 ### Updating published translations
+* *Note: Authors retain access to their projects*
+* To update a published translation, follow the same procedure as outlined in [Your workspace](#your-workspace)
+* Once the new text has been saved, the `UPDATE` button will appear on the home page next to your project
+* **Only click `UPDATE` when your work has been peer-reviewed, or you are satisfied it is completed**
+* A dialog will be displayed confirming your request to move your translation to the `published` branch of `bilara-data`
+* The SuttaCentral publications manager will do a final check of the publication details before it is accepted and published to SuttaCentral
+
+[[images/update.png]]
