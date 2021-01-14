@@ -1,10 +1,12 @@
+A translation should aim to fully communicate the content of the root text in the target language without loss or change in meaning. Translation should be transparent; the translator should disappear. It is not about you or your ideas, but about helping the reader understand the Dhamma. Bearing these ideals in mind, we always strive to make our translations a more perfect expression of the Dhamma.
+
 SuttaCentral encourages and supports the development of different perspectives and approaches to translation. It is not our role to edit or assess the work of any translations in detail. Nevertheless, we have a responsibility to ensure that translators working with us maintain a good standard of quality and reliability.
 
-The fundamental role of a translation is to make the teachings available to people in their own language. For this reason, it is important to ensure that a translation be idiomatic and accessible. We encourage translators to read a little background on the theory of translation so as to be familiar with the different approaches.
+The purpose of a translation is to make the teachings available to people in their own language. For this reason, ensure that a translation be idiomatic and accessible. We encourage translators to read some background on the theory of translation so as to be familiar with the different approaches. You can start with Wikipedia:
 
 https://en.wikipedia.org/wiki/Translation
 
-When making an idiomatic translation, ask yourself, “Does this sound like something a native speaker might actually have said?” Try to avoid using unusual or Buddhist-specific terms, especially when it comes to rendering technical terms from English. Remember that the existing English translations stems from more than a century of work, research, and discussion, yet still have many areas needing improvement.
+When making an idiomatic translation, ask yourself, “Does this sound like something a native speaker might actually have said?” Try to avoid using unusual or Buddhist-specific terms, especially when it comes to rendering technical terms from English. Remember that the existing English translations have evolved over more than a century of work, research, and discussion, yet still have many areas needing improvement.
 
 A translator should try to balance consistency, readability, and accuracy. Finally, they should take care of all the little details.
 
@@ -28,15 +30,15 @@ Readability is the ease with which a reader can understand a written text.
 
 https://en.wikipedia.org/wiki/Readability
 
-I recommend avoiding using any Pali or Sanskrit words in your translation. It is a translation, translate it.
+I recommend using no Pali or Sanskrit words in your translation. It is a translation, translate it.
 
 ### Accuracy
 
-While there is no one correct way to translate a text, there are many incorrect ways. Not everything is a matter of opinion, and your choices must be informed by the facts. If you are not an expert in Pali or other original languages, you must defer to the opinions of experts. 
+While there is no one correct way to translate a text, there are many incorrect ways. Not everything is a matter of opinion, and your choices must be informed by the facts. **If you are not an expert in Pali or other original languages, you must defer to the opinions of experts.** 
 
-Generally speaking, each generation of translators has the benefit of previous translations, so they get better over time. If you see contradictions between translations, this is often because the later translator has access to more knowledge. So avoid making an "average" of different translations. If you are unsure, ask.
+Generally speaking, each generation of translators has the benefit of previous translations, so they get better over time. If you see contradictions between translations, this is often because the later translator has access to more knowledge. So avoid making an “average” of different translations. If you are unsure, ask.
 
-Accurate does not mean literal. To paraphrase Isaac Asimov, literalness is the last resort of the incompetent. That's not always true, of course, since there is a genuine place for literal translations. However, it is true that when making a translation if you do not really understand it, the temptation is just to make a literal rendering in lieu of true understanding.
+Accurate does not mean literal. To paraphrase Isaac Asimov, literalness is the last resort of the incompetent. Thats not always true, of course, since there is a genuine place for literal translations. However, beware the temptation to just to make a literal rendering in lieu of true understanding.
 
 ## Little details
 
@@ -62,6 +64,6 @@ Following are the conventions for English. Conventions for quote marks, dashes, 
 - Bilara supports simple markdown:
     - `_underscore_` indicates a quoted word in another language, typically Pali.
     - `*asterisk*` indicates emphasis (italics).
-    - `**double asterisk**` indicates strong emphasis (You don't want to use this.)
-- Never include any artefacts in your translation such as line breaks, Word or other document formatting, HTML, or anything else. Just the text.
+    - `**double asterisk**` indicates strong emphasis (You don’t want to use this.)
+- Never include any artifacts in your translation such as line breaks, Word or other document formatting, HTML, or anything else. Just the text.
 
