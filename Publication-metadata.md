@@ -1,4 +1,4 @@
-_Notes related to metadata maintained in [\_publication.json](https://github.com/suttacentral/bilara-data/blob/published/_publication.json) [DRAFT]_
+_Notes related to metadata maintained in the master publication file for SuttaCentral_
 
 The `_publication.json` file at the top level of the `bilara-data` repository includes all SuttaCentral publication details. Each entry records a single publication event as a JSON object. Only essential information is recorded; enough to make sense on a standalone basis.
 ## Schema properties
@@ -62,4 +62,36 @@ edition|The entity responsible for making the resource available, the format, da
   },
 ```
 ## Collaborating on a project
-In the case where there are two or more authors working together on a translation project...
+In the case where there are two or more authors working together on a translation project, `author_uid` becomes the joint author/team name, and the  `collaborator` property is included, which holds an array of author objects.
+### Collaborators Example 1
+```
+    "author_uid": "sujato-walton",
+    "collaborator": [
+      {
+        "collaborator_uid": "sujato",
+        "author_name": "Bhikkhu Sujato",
+        "author_github_handle": "sujato"
+      },
+      {
+        "collaborator_uid": "walton",
+        "author_name": "Jessica Walton",
+        "author_github_handle": ""
+      }
+    ],
+```
+### Collaborators Example 2
+```
+    "author_uid": "my-team",
+    "collaborator": [
+      {
+        "collaborator_uid": "nyeinchanaye",
+        "author_name": "Ma Nyein Nyein Chan Chan",
+        "author_github_handle": "NyeinChanAye"
+      },
+      {
+        "collaborator_uid": "ashinsarana",
+        "author_name": "Ashin Sarana",
+        "author_github_handle": "ashinsarana"
+      }
+    ],
+```
