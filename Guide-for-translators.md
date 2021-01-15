@@ -16,6 +16,7 @@ Once you have contacted SuttaCentral and discussed the texts you wish to transla
 #### Table of Contents
 [Logging in](#logging-in)\
 [The home page](#the-home-page)\
+[Your workspace](#your-workspace)\
 [Customising your workspace](#customising-your-workspace)\
 [Search, find, and replace](#search-find-and-replace)\
 [Requesting peer review](#requesting-peer-review)\
