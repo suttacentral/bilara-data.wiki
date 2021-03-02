@@ -10,12 +10,11 @@ root/pli/ms
 
 ## Step 2
 
-* navigate to the bilara-data repo (i.e. bilara/repo)
-    - **This is confusing, which one is it? What is the relationship between these things?**
+* navigate to the bilara-data repo.
 * checkout the published branch
 * make sure it's up to date
 * create a new branch from it, in this case I will use `publish-root-pli-ms`
-    - better to use the full name of the thing, right?
+
 
 ```
 git checkout published
