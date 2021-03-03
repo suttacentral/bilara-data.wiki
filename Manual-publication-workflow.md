@@ -40,3 +40,7 @@ git push -u origin publish-root-pli-ms
 * Create a Pull Request, from `publish-root-pli-ms` to `published` 
     - get the branches right!
 * Once the pull request has been accepted, the texts are in the `published` branch!
+
+# Unpublishing
+
+To manually unpublish something, delete it from the published branch.
