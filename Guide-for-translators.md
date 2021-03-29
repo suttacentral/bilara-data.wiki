@@ -5,8 +5,8 @@ Before beginning translation, please read the [SuttaCentral translation style gu
 ### Getting help
 The SuttaCentral community is here to help!
 * If you have general questions (e.g. about the style guide), post them on the [SuttaCentral Discourse Forum](https://discourse.suttacentral.net/)
-* If you are seeking a peer to review your work in progress, contact the [Bilara translators thread](https://discourse.suttacentral.net/t/continuation-of-discussion-for-bilara-users/16477)
-* If you require assistance with GitHub or Bilara, contact @carmi in the [Bilara translators thread](https://discourse.suttacentral.net/t/continuation-of-discussion-for-bilara-users/16477)
+* If you are seeking a peer to review your work in progress, let the community know in the [Bilara translators thread](https://discourse.suttacentral.net/t/continuation-of-discussion-for-bilara-users/16477)
+* If you require assistance with GitHub or Bilara, ping @carmi in the [Bilara translators thread](https://discourse.suttacentral.net/t/continuation-of-discussion-for-bilara-users/16477)
 ### Project setup
 Once you have contacted SuttaCentral and discussed the texts you wish to translate, a project will be set up for you in Bilara. Next steps:
 * Create a GitHub account (if you already have one proceed to next step)
