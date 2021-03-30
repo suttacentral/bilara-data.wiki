@@ -67,4 +67,4 @@ This would not cause any problem with the DN translations, as they are still enc
 
 It is also possible for translations to be added by virtue of their existence within the translation folder, even an appropriately named json file simply containing `{}` is enough, altough existing translations can also be added. However these files will have no "connection" with a root file and will not be able to be worked on without an entry in `_project.json` or `_publication.json`.
 
-Note that within the Bilara-data scheme a translation can stand on its own and has no intrinsic connection with a root text, this connection is a practicality which allows translation.
+Note that within the Bilara-data scheme a translation can stand on its own and has no intrinsic connection with a root text (as a practical example, there might be multiple root editions which the translation draws from), nevertheless the bilara app needs to know what root text to show a column for, using _publication.json to define this connection will likely be retired at some point.
