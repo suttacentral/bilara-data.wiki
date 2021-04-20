@@ -63,8 +63,10 @@ A project can be modified. For example, if the Klingon translation has gone very
 
 This would not cause any problem with the DN translations, as they are still encompassed by the project.
 
-## Adding translations files or stubs
+## add translation files or stubs define properties in _publication.json
 
-It is also possible for translations to be added by virtue of their existence within the translation folder, even an appropriately named json file simply containing `{}` is enough, altough existing translations can also be added. However these files will have no "connection" with a root file and will not be able to be worked on without an entry in `_project.json` or `_publication.json`.
+It is also possible for translations to be added by virtue of their existence within the translation folder, even an appropriately named json file simply containing `{}` is enough, altough existing translations can also be added. However these files will have no "connection" with a root file and will not be able to be worked on without an entry in `_project.json` or `_publication.json`. If a file does not have an applicable entry in `_project.json`, then the bilara server will attempt to use `_publication.json`, specifically the `root_lang_iso` and `root_lang_code` properties to automatically find applicable root files.
 
-Note that within the Bilara-data scheme a translation can stand on its own and has no intrinsic connection with a root text (as a practical example, there might be multiple root editions which the translation draws from), nevertheless the bilara app needs to know what root text to show a column for, using _publication.json to define this connection will likely be retired at some point.
+Note that within the Bilara data scheme a translation can stand on its own and has no intrinsic connection with a root text (as a practical example, there might be multiple root editions in different languages which the translation draws from).
+
+It is likely that at some point the Bilara translation app will no longer use `_publication.json` to determine root texts, and will require this relationship be explicitly defined in `_project.json`. At this point, `_project.json` will be exclusively used for the unpublished (working) branch, and `_publication.json` will be exclusively used for the published branch, with no overlap.
