@@ -57,13 +57,13 @@ Following are the conventions for English. Conventions for quote marks, dashes, 
     - Em-dash indicates a break in a sentence—like this.
 - Dashes never take a space on either side.
 - Always use “proper curly quote marks” not "straight quotes".
-- One space after period.
+- One space after period. Never use double spaces anywhere.
 - No space before .?!:;
 - Use the [Oxford comma](https://en.wikipedia.org/wiki/Serial_comma).
 - Use proper conventions for capitalization for names.
 - Bilara supports simple markdown:
     - `_underscore_` indicates a quoted word in another language, typically Pali.
     - `*asterisk*` indicates emphasis (italics).
-    - `**double asterisk**` indicates strong emphasis (You don’t want to use this.)
+    - `**double asterisk**` indicates strong emphasis (You probably don’t want to use this.)
 - Never include any artifacts in your translation such as line breaks, Word or other document formatting, HTML, or anything else. Just the text.
 
