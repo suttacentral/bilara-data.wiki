@@ -5,8 +5,7 @@ Before beginning translation, please read the [SuttaCentral translation style gu
 ### Getting help
 The SuttaCentral community is here to help!
 * If you have general questions (e.g. about the style guide), post them on the [SuttaCentral Discourse Forum](https://discourse.suttacentral.net/)
-* If you are seeking a peer to review your work in progress, let the community know in the [Bilara translators thread](https://discourse.suttacentral.net/t/continuation-of-discussion-for-bilara-users/16477)
-* If you require assistance with GitHub or Bilara, ping @carmi in the [Bilara translators thread](https://discourse.suttacentral.net/t/continuation-of-discussion-for-bilara-users/16477)
+* If you are seeking a peer to review your work in progress, or require assistance with GitHub or Bilara, let the community know in the [Bilara translators thread](https://discourse.suttacentral.net/t/continuation-of-discussion-for-bilara-users-part-2/20151)
 ### Project setup
 Once you have contacted SuttaCentral and discussed the texts you wish to translate, a project will be set up for you in Bilara. Next steps:
 * Create a GitHub account (if you already have one proceed to next step)
@@ -56,7 +55,7 @@ Once you have contacted SuttaCentral and discussed the texts you wish to transla
 
 [[images/search-replace.png]]
 ### Requesting peer review
-The SuttaCentral community is here to help! If you are seeking a peer to review your work in progress, If you are seeking a peer to review your work in progress, let the community know in the [Bilara translators thread](https://discourse.suttacentral.net/t/continuation-of-discussion-for-bilara-users/16477)
+The SuttaCentral community is here to help! If you are seeking a peer to review your work in progress, let the community know in the [Bilara translators thread](https://discourse.suttacentral.net/t/continuation-of-discussion-for-bilara-users-part-2/20151)
 ### Publishing translations
 *Note: The `PUBLISH` button will appear on the home page next to your project as soon as you begin a translation (regardless of the percentage completed).*
 * **Click `PUBLISH` when your work has been peer-reviewed, or you are satisfied it is completed**
