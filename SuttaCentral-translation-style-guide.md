@@ -68,8 +68,8 @@ Following are the conventions for English. Conventions for quote marks, dashes, 
     - `**double asterisk**` indicates strong emphasis (You probably don’t want to use this.)
 - Never include any artifacts in your translation such as line breaks, Word or other document formatting, HTML, or anything else. Just the text.
 
-|Common issues|How to fix|
+|Common questions|How to fix|
 |---|---|
-|How to insert curly double quotes|Use `alt+0147` for opening quotes and `alt+0148` for closing quotes.<br/>For a list of codes see [https://unicode-table.com/en/alt-codes/](https://unicode-table.com/en/alt-codes/).|
-|How to remove extra whitespace|Try the following tool [https://www.browserling.com/tools/remove-whitespace](https://www.browserling.com/tools/remove-whitespace)|
-|How to remove newline characters|Try the following tool [https://www.browserling.com/tools/newlines-to-spaces](https://www.browserling.com/tools/newlines-to-spaces)|
+|How to insert curly double quotes?|Use `alt+0147` for opening quotes and `alt+0148` for closing quotes.<br/>For a list of codes see [https://unicode-table.com/en/alt-codes/](https://unicode-table.com/en/alt-codes/).|
+|How to remove extra whitespace?|Try the following tool [https://www.browserling.com/tools/remove-whitespace](https://www.browserling.com/tools/remove-whitespace).|
+|How to remove newline characters?|Try the following tool [https://www.browserling.com/tools/newlines-to-spaces](https://www.browserling.com/tools/newlines-to-spaces).|
