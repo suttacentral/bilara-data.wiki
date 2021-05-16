@@ -5,9 +5,9 @@ Before beginning translation, please read the [SuttaCentral translation style gu
 ### Getting help
 The SuttaCentral community is here to help!
 * If you have general questions (e.g. about the style guide), post them on the [SuttaCentral Discourse Forum](https://discourse.suttacentral.net/)
-* If you are seeking a peer to review your work in progress, or require assistance with GitHub or Bilara, let the community know in the [Bilara translators thread](https://discourse.suttacentral.net/t/continuation-of-discussion-for-bilara-users-part-2/20151)
+* If you are seeking a peer to review your work in progress, or require assistance with Bilara, let the community know in the [Bilara translators thread](https://discourse.suttacentral.net/t/continuation-of-discussion-for-bilara-users-part-2/20151)
 ### Project setup
-Once you have contacted SuttaCentral and discussed the texts you wish to translate, a project will be set up for you in Bilara. Next steps:
+Once you have contacted SuttaCentral and discussed the texts you wish to translate with Bhante Sujato, a project will be set up for you in Bilara. Next steps:
 * Create a GitHub account (if you already have one proceed to next step)
 * Accept the GitHub invitation to join `bilara-data` (sent to email associated with account)
 * Authorize `bilara-data`
@@ -44,7 +44,7 @@ Once you have contacted SuttaCentral and discussed the texts you wish to transla
 [[images/TM-select.png]]
 ### Customising your workspace
 * Click the button (see screenshot) to add columns to your workspace e.g. comments, references, other translations
-* Rearrange the order of columns by clicking and dragging the column headings
+* Rearrange the order of columns by clicking and dragging the column headings (when the cursor changes to a hand)
 
 [[images/add-columns.png]]
 ### Search, find, and replace
@@ -60,13 +60,13 @@ The SuttaCentral community is here to help! If you are seeking a peer to review 
 *Note: The `PUBLISH` button will appear on the home page next to your project as soon as you begin a translation (regardless of the percentage completed).*
 * **Click `PUBLISH` when your work has been peer-reviewed, or you are satisfied it is completed**
 * A dialog will be displayed confirming your request to move your translation to the `published` branch of `bilara-data`
-* The SuttaCentral publications manager will do a final check of the publication details before it is accepted and published to SuttaCentral
+* The SuttaCentral publications manager will do a final check of the publication details before it is accepted and published to SuttaCentral (_Note: The translation will progress through a series of steps. Updates to the website are approximately once a week._)
 
 [[images/publish.png]]
 ### Updating published translations
 *Note: Authors retain access to their projects. The `UPDATE` button will appear on the home page next to your project once new text has been entered and saved.*
 * **Click `UPDATE` when your work has been peer-reviewed, or you are satisfied it is completed**
 * A dialog will be displayed confirming your request to move your translation to the `published` branch of `bilara-data`
-* The SuttaCentral publications manager will do a final check of the publication details before it is accepted and published to SuttaCentral
+* The SuttaCentral publications manager will do a final check of the publication details before it is accepted and published to SuttaCentral (_Note: The translation will progress through a series of steps. Updates to the website are approximately once a week._)
 
 [[images/update.png]]
