@@ -50,14 +50,15 @@ Following are the conventions for English. Conventions for quote marks, dashes, 
 - Always use [Unicode](https://en.wikipedia.org/wiki/Unicode_input). We do not support any non-Unicode text.
 - When writing Ā in Pali, make sure to use the Latin Ā **not** the Greek Ᾱ. They may look the same, but they are different letters.
 - Always use [ellipsis](https://en.wikipedia.org/wiki/Ellipsis#Input) (…), never three dots (...).
-- Ellipsis takes a space on either side.
+- Ellipsis takes a space on either side ( … ).
 - Use [dashes](https://en.wikipedia.org/wiki/Dash) correctly:
     - Hyphen joins words (station-master).
     - En-dash indicates range usually of numbers (AN 3.43–7)
     - Em-dash indicates a break in a sentence—like this.
 - Dashes never take a space on either side.
 - Always use “proper curly quote marks” not "straight quotes".
-- One space after period. Never use double spaces anywhere.
+- One space after period.
+- Never use double spaces anywhere.
 - No space before .?!:;
 - Use the [Oxford comma](https://en.wikipedia.org/wiki/Serial_comma).
 - Use proper conventions for capitalization for names.
@@ -67,3 +68,8 @@ Following are the conventions for English. Conventions for quote marks, dashes, 
     - `**double asterisk**` indicates strong emphasis (You probably don’t want to use this.)
 - Never include any artifacts in your translation such as line breaks, Word or other document formatting, HTML, or anything else. Just the text.
 
+|Common issues|How to fix|
+|---|---|
+|How to insert curly double quotes|Use `alt+0147` for opening quotes and `alt+0148` for closing quotes.<br/>For a list of codes see [https://unicode-table.com/en/alt-codes/](https://unicode-table.com/en/alt-codes/).|
+|How to remove extra whitespace|Try the following tool [https://www.browserling.com/tools/remove-whitespace](https://www.browserling.com/tools/remove-whitespace)|
+|How to remove newline characters|Try the following tool [https://www.browserling.com/tools/newlines-to-spaces](https://www.browserling.com/tools/newlines-to-spaces)|
