@@ -16,14 +16,14 @@ Here is an outline of the steps for preparing a Sanskrit text for translation on
    - Paragraph increments are usually added to `<hX>`, `<p>`, `<ul>`, `<ol>`, `<dl>`. However do not be rigid about this, especially to keep consistency with source text. 
 8. If data other than regular text content is present, make sure it is wrapped as `<span class='reference'>`, `<span class='comment'>`, `<span class='variant'>`, etc.
 9. Check that any other HTML in the file is well-formed and consistent with SC standards and usages.
-10. Make sure all HTML uses ‘single quotes’. 
+10. Make sure all HTML uses `'single quotes'`. 
 11. Create segments. 
-   - Typically, use punctuation as the basis, then refine it by an initial reading of the text. It is much more efficient to get the segmenting right now than fix it later!
+    - Typically, use punctuation as the basis, then refine it by an initial reading of the text. It is much more efficient to get the segmenting right now than fix it later!
 12. Wrap segments in `<span class='root'>` (and `<span class='translation'>` if there is one).
 13. Run `tidy –doctype html5 –output-html 1 –tidy-mark 0 –quiet 1 –output-encoding utf8 -w 0 –show-warnings 0 -m  *.html`
-   - fix any errors.
+    - fix any errors.
 
-This wil produce an HTML file something like the following.
+This will produce an HTML file something like the following.
 
 ```
 <!DOCTYPE html>
