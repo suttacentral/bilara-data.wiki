@@ -11,7 +11,7 @@ Here is an outline of the steps for preparing a Sanskrit text for translation on
    - Keep the original file name: `sa_candrasUtra.xml`
 5. Make an HTML file from a local copy of the text.
 6. Delete all front and end matter, including metadata etc.
-7. Ensure the HTML file is well-structured with appropriate heading and `<p>` tags. Occasionally other semantic tags such as lists might be used. Ensure each text is wrapped in `<article id='uid'>, and each `<h1>` is wrapped in `<header>`.
+7. Ensure the HTML file is well-structured with appropriate heading and `<p>` tags. Occasionally other semantic tags such as lists might be used. Ensure each text is wrapped in `<article id='uid'>`, and each `<h1>` is wrapped in `<header>`.
 7. Add paragraph numbers of the form `<p id='sf276:1'>`. Remember, headings take zeroth level.
    - Paragraph increments are usually added to `<hX>`, `<p>`, `<ul>`, `<ol>`, `<dl>`. However do not be rigid about this, especially to keep consistency with source text. 
 8. If data other than regular text content is present, make sure it is wrapped as `<span class='reference'>`, `<span class='comment'>`, `<span class='variant'>`, etc.
