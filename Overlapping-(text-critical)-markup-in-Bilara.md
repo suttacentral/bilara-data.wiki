@@ -89,12 +89,12 @@ HTML tidy will wrap up overlapping tags, like a browser. But unlike the browser,
 
 Each `<supplied>` is closed before the `</segment>`, and there’s no funny business with unwrapoped content or extra tags. Cool.
 
-But wait! Now the `<p>` tags are a problem, because you can’t nest a block-level element inside `<p>`. (It’s a whole thing. Other block-level tags like `<hX>`, lists, and `<blockquote>` should be okay, as they are not [phrasing content](https://html.spec.whatwg.org/multipage/dom.html#phrasing-content-2).)
+But wait! Now the `<p>` tags are a problem, because you can’t nest a block-level element inside `<p>`. (It’s a whole thing. Other block-level tags like lists, and `<blockquote>` should be okay, as they are not [phrasing content](https://html.spec.whatwg.org/multipage/dom.html#phrasing-content-2). `<hX>` is unfortunately not okay, so change to `<heading1>` etc.)
 
 Let us then embrace the chaos: change `<p>` to `<paragraph>`, then run:
 
 ```
-tidy --doctype html5 --output-html 1 --tidy-mark 0 --quiet 1 --output-encoding utf8 -w 0 --show-warnings 0 --new-blocklevel-tags paragraph,segment --new-inline-tags supplied -m test.html
+tidy --doctype html5 --output-html 1 --tidy-mark 0 --quiet 1 --output-encoding utf8 -w 0 --show-warnings 0 --new-blocklevel-tags paragraph,segment,heading1 --new-inline-tags supplied,comment -m  test.html
 ```
 
 This outputs:
