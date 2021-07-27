@@ -46,7 +46,7 @@ outline:  2px dotted red;
 
 If you open that up in a browser, you’ll see that it doesn’t handle it correctly. The `<i>` styles work across the segment boundaries, but the segments, surrounded by dotted outline, don’t apply where they follow a `</i>` within the segment.  Yikes!
 
-![](https://cdn.pixabay.com/photo/2016/01/03/00/43/upload-1118929_960_720.png)
+![](https://github.com/suttacentral/demo/blob/master/Screenshot%20from%202021-07-27%2014-55-20.png?raw=true)
 
 Here’s what the browser is doing to make this problem.
 
