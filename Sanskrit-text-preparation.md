@@ -2,6 +2,8 @@ Here is an outline of the steps for preparing a Sanskrit text for translation on
 
 ## prepare HTML
 
+This is assuming we are preparing root text only, not root + translation.
+
 1. Select a source text. 
    - Let’s assume our text is the Candrasūtra.
 2. If the text is already on SC, identify it by its project and UID. 
@@ -16,50 +18,78 @@ Here is an outline of the steps for preparing a Sanskrit text for translation on
 7. Ensure the HTML file is well-structured with appropriate heading and `<p>` tags. Occasionally other semantic tags such as lists might be used. Ensure each text is wrapped in `<article id='uid'>`, and each `<h1>` is wrapped in `<header>`.
 7. Add paragraph numbers of the form `<p id='sf276:1'>`. Remember, headings take zeroth level.
    - Paragraph increments are usually added to `<hX>`, `<p>`, `<ul>`, `<ol>`, `<dl>`. However do not be rigid about this, especially to keep consistency with source text. 
-8. If data other than regular text content is present, make sure it is wrapped as `<span class='reference'>`, `<span class='comment'>`, or `<span class='variant'>`.
+8. If data other than regular text content is present, make sure it is wrapped as `<reference>`, `<comment>`, or `<variant>`.
 9. Check that any other HTML in the file is well-formed and consistent with SC standards and usages.
 10. Make sure all HTML uses `'single quotes'`. 
 11. Create segments. 
     - Typically, use punctuation as the basis, then refine it by an initial reading of the text. It is much more efficient to get the segmenting right now than fix it later!
-12. Wrap segments in `<span class='root'>` (and `<span class='translation'>` if there is one).
-    - Each `<span class='root'>` is a single “segment” and will be assigned a segment number.
-12. Make sure any inline tags (such as `<i>`) are contained within `<span class='root'>`, not crossing segment barriers, else it will create HTML weirdness.
-12. Make sure `<span class='reference'>`, `<span class='comment'>`, and `<span class='variant'>` live *inside* `<span class='root'>`.
-13. Run `tidy –doctype html5 –output-html 1 –tidy-mark 0 –quiet 1 –output-encoding utf8 -w 0 –show-warnings 0 -m  *.html`
-    - fix any errors.
+12. Wrap segments in `<segment>`.
+12. Make sure `<reference>`, `<comment>`, and `<variant>` live *inside* `<segment>`.
+13. Follow instructions [here](https://github.com/suttacentral/bilara-data/wiki/Overlapping-(text-critical)-markup-in-Bilara) for running HTML tidy and eliminating overlapping markup.
 
 This will produce an HTML file something like the following.
 
 ```
-<!DOCTYPE html>
-<html>
-<head>
-<title></title>
-</head>
-<body>
 <article id='sf276'>
 <header>
-<h1 id='sf276:0'><span class='root'>Candrasūtra</span></h1>
+<h1 id='sf276:0'></h1>
+<segment>Candrasūtra</segment>
 </header>
-<p id='sf276:1'><span class='root'>evaṃ mayā śrutam</span> <span class='root'>ekasama<i>yaṃ bhagavāñ</i> śrāvastyāṃ viharati jet<i>a</i>v<i>a</i>n<i>a</i> anāthapiṇḍad<i>ā</i>r<i>ā</i>m<i>e /</i></span></p>
-<p id='sf276:2'><span class='root'>tena khalu samayena rāhuṇā asurendreṇa sarvaṃ candramaṇḍalam āvṛtam*</span> <i>/</i></p>
-<p id='sf276:3'><span class='root'><i>atha</i> yā devatā tasmiṃ<i>ś</i> candramaṇḍala adhyuṣitā sā bhītā trast<i>ā</i> saṃvignā āhṛṣṭaromakūpā yena bhagavāṃs teno<i>pajagāma /</i> upetya bha<i>ga</i>v<i>a</i>tpādau śirasā <i>vanditvaikāṃ</i>te 'sthād ekāntasthitā sā devatā tasyāṃ velāyāṃ gāthā babhāṣe //</span></p>
-<p id='sf276:4'><span class='root'>buddhavīra namas te 'stu vipramuktāya sarvataḥ<span class='comment'>Ed. bhitā but MS reads bhītā</span></span> <span class='root'>saṃbādhapratipannāsmi tasya me śaraṇaṃ bhava :<span class='comment'>Ed. buddha vīra</span></span></p>
+<p id='sf276:1'>
+<segment>evaṃ mayā śrutam</segment>
+<segment>ekasama<supplied>yaṃ bhagavāñ</supplied> śrāvastyāṃ viharati jet<supplied>a</supplied>v<supplied>a</supplied>n<supplied>a</supplied> anāthapiṇḍad<supplied>ā</supplied>r<supplied>ā</supplied>m<supplied>e /</supplied></segment>
+</p>
+<p id='sf276:2'>
+<segment>tena khalu samayena rāhuṇā asurendreṇa sarvaṃ candramaṇḍalam āvṛtam*</segment>
+<supplied>/</supplied></p>
+<p id='sf276:3'>
+<segment><supplied>atha</supplied> yā devatā tasmiṃ<supplied>ś</supplied> candramaṇḍala adhyuṣitā sā bhītā trast<supplied>ā</supplied> saṃvignā āhṛṣṭaromakūpā yena bhagavāṃs teno<supplied>pajagāma /</supplied> upetya bha<supplied>ga</supplied>v<supplied>a</supplied>tpādau śirasā <supplied>vanditvaikāṃ</supplied>te 'sthād ekāntasthitā sā devatā tasyāṃ velāyāṃ gāthā babhāṣe //</segment>
+</p>
+<p id='sf276:4'>
+<segment>buddhavīra namas te 'stu vipramuktāya sarvataḥ<comment>Ed. bhitā but MS reads bhītā</comment></segment>
+<segment>saṃbādhapratipannāsmi tasya me śaraṇaṃ bhava :<comment>Ed. buddha vīra</comment></segment>
+</p>
 <blockquote class='gatha'>
-<p id='sf276:5'><span class='verse-line'><span class='root'>arhantaṃ sugataṃ loke candramāḥ śaraṇaṃ gataḥ</span></span> <span class='verse-line'><span class='root'>rāhoś candramasaṃ muñca buddhā lokānukampakāḥ //</span></span></p>
+<p id='sf276:5'>
+<segment><span class='verse-line'>arhantaṃ sugataṃ loke candramāḥ śaraṇaṃ gataḥ</span></segment>
+<segment><span class='verse-line'>rāhoś candramasaṃ muñca buddhā lokānukampakāḥ //</span></segment>
+</p>
 </blockquote>
-<p id='sf276:6'><span class='root'>bhagavān āha //</span></p>
-<p><span class='root'>tamonudaṃ taṃ nabhasi prabhākaraṃ virocanaṃ śukla<i>v</i>iśuddhavarcasam*</span> <span class='root'>rāho ś<i>a</i>śāṅkaṃ grasa māntarīkṣe praj<i>ā</i>pr<i>a</i>dīpaṃ drutam utsṛjainam* //</span></p>
-<p id='sf276:7'><span class='root'>atha rāhuṇā as<i>u</i>rendreṇa tvaritatvaritaṃ candramaṇḍalam utsṛṣṭam* ⟨/⟩</span> <span class='root'>tataḥ sa<i>ṃ</i>tvaramāṇo 'sau rāhuś candram avāsṛ<i>jat*</i></span> <span class='root'><i>saṃsvinnagātro vya</i>thitaḥ saṃbhr<i>ānta āturo ya</i>thā //</span></p>
-<p id='sf276:8'><span class='root'>adrākṣīd baḍir vairocano <i>rāhuṇā</i> asurendreṇa tvaritatvaritaṃ candr<i>a</i>maṇḍala<i>m utsṛṣṭam* / dṛṣṭvā ca baḍi</i>r gāthāṃ babhāṣe //</span></p>
-<p id='sf276:9'><span class='root'>ki<i>ṃ</i> nu sa<i>ṃ</i>tv<i>aramāṇas</i> tv<i>aṃ</i> rāhuś candraṃ vimuñcasi ·</span> <span class='root'>saṃsvinnagātro vyathitaḥ saṃ<i>bhrānta āturo yathā</i> <i>//</i><span class='comment'>Cf. Pelliot Sanskrit bleu 449 Ac: /// ro yathā //</span></span></p>
-<p id='sf276:10'><span class='root'><i>rāhur avocat* //</i></span></p>
-<p><span class='root'><i>sa</i>ptadhā me sphalen mūrdhā <i>jīvan na sukha</i>m āp<i>nu</i>yāṃ</span> <span class='root'>ta<i>tra buddh</i>ābhigītena muñceyaṃ śaśinaṃ na cet*<span class='comment'>Cf. Pelliot Sanskrit bleu 449 Ac: rāhu prāha // saptadhā me sphal[e] mūrdhā</span></span></p>
-<p id='sf276:11'><span class='root'><i>baḍir vairocano 'vocat* /</i></span> <span class='root'>x x x x x - - - x x x x madarśi<i>nāṃ</i></span> <span class='root'><i>teṣāṃ gāthābhigītena rāhuś candraṃ vimuñcati //</i><span class='comment'>Cf. Pelliot Sanskrit bleu 449 Ad: + + + + + .. .. .. .. .. .. .. (bh)i(g)itena muñce</span></span></p>
-<p id='sf276:12'><span class='root'><i>candrasūtraṃ samāptam* //</i></span></p>
+<p id='sf276:6'>
+<segment>bhagavān āha //</segment>
+</p>
+<p>
+<segment>tamonudaṃ taṃ nabhasi prabhākaraṃ virocanaṃ śukla<supplied>v</supplied>iśuddhavarcasam*</segment>
+<segment>rāho ś<supplied>a</supplied>śāṅkaṃ grasa māntarīkṣe praj<supplied>ā</supplied>pr<supplied>a</supplied>dīpaṃ drutam utsṛjainam* //</segment>
+</p>
+<p id='sf276:7'>
+<segment>atha rāhuṇā as<supplied>u</supplied>rendreṇa tvaritatvaritaṃ candramaṇḍalam utsṛṣṭam* ⟨/⟩</segment>
+<segment>tataḥ sa<supplied>ṃ</supplied>tvaramāṇo 'sau rāhuś candram avāsṛ<supplied>jat*</supplied></segment>
+<segment><supplied>saṃsvinnagātro vya</supplied>thitaḥ saṃbhr<supplied>ānta āturo ya</supplied>thā //</segment>
+</p>
+<p id='sf276:8'>
+<segment>adrākṣīd baḍir vairocano <supplied>rāhuṇā</supplied> asurendreṇa tvaritatvaritaṃ candr<supplied>a</supplied>maṇḍala<supplied>m utsṛṣṭam* / dṛṣṭvā ca baḍi</supplied>r gāthāṃ babhāṣe //</segment>
+</p>
+<p id='sf276:9'>
+<segment>ki<supplied>ṃ</supplied> nu sa<supplied>ṃ</supplied>tv<supplied>aramāṇas</supplied> tv<supplied>aṃ</supplied> rāhuś candraṃ vimuñcasi ·</segment>
+<segment>saṃsvinnagātro vyathitaḥ saṃ<supplied>bhrānta āturo yathā</supplied> <supplied>//</supplied><comment>Cf. Pelliot Sanskrit bleu 449 Ac: /// ro yathā //</comment></segment>
+</p>
+<p id='sf276:10'>
+<segment><supplied>rāhur avocat* //</supplied></segment>
+</p>
+<p>
+<segment><supplied>sa</supplied>ptadhā me sphalen mūrdhā <supplied>jīvan na sukha</supplied>m āp<supplied>nu</supplied>yāṃ</segment>
+<segment>ta<supplied>tra buddh</supplied>ābhigītena muñceyaṃ śaśinaṃ na cet*<comment>Cf. Pelliot Sanskrit bleu 449 Ac: rāhu prāha // saptadhā me sphal[e] mūrdhā</comment></segment>
+</p>
+<p id='sf276:11'>
+<segment><supplied>baḍir vairocano 'vocat* /</supplied></segment>
+<segment>x x x x x - - - x x x x madarśi<supplied>nāṃ</supplied></segment>
+<segment><supplied>teṣāṃ gāthābhigītena rāhuś candraṃ vimuñcati //</supplied><comment>Cf. Pelliot Sanskrit bleu 449 Ad: + + + + + .. .. .. .. .. .. .. (bh)i(g)itena muñce</comment></segment>
+</p>
+<p id='sf276:12'>
+<segment><supplied>candrasūtraṃ samāptam* //</supplied></segment>
+</p>
 </article>
-</body>
-</html>
 ```
 
 ## prepare JSON
@@ -74,37 +104,37 @@ To do it manually, I would follow these steps.
 2. Put each segment on a separate line
 
 ```
-<article id='sf276'><header><h1 id='sf276:0'><span class='root'>Candrasūtra</span></h1></header>
-<p id='sf276:1'><span class='root'>evaṃ mayā śrutam</span>
-<span class='root'>ekasama<i>yaṃ bhagavāñ</i> śrāvastyāṃ viharati jet<i>a</i>v<i>a</i>n<i>a</i> anāthapiṇḍad<i>ā</i>r<i>ā</i>m<i>e /</i></span></p>
-<p id='sf276:2'><span class='root'>tena khalu samayena rāhuṇā asurendreṇa sarvaṃ candramaṇḍalam āvṛtam*</span> <i>/</i></p>
-<p id='sf276:3'><span class='root'><i>atha</i> yā devatā tasmiṃ<i>ś</i> candramaṇḍala adhyuṣitā sā bhītā trast<i>ā</i> saṃvignā āhṛṣṭaromakūpā yena bhagavāṃs teno<i>pajagāma /</i> upetya bha<i>ga</i>v<i>a</i>tpādau śirasā <i>vanditvaikāṃ</i>te ‘sthād ekāntasthitā sā devatā tasyāṃ velāyāṃ gāthā babhāṣe //</span></p>
-<p id='sf276:4'><span class='root'>buddhavīra namas te ‘stu vipramuktāya sarvataḥ<span class='comment'>Ed. bhitā but MS reads bhītā</span></span>
-<span class='root'>saṃbādhapratipannāsmi tasya me śaraṇaṃ bhava :<span class='comment'>Ed. buddha vīra</span></span></p>
-<blockquote class='gatha'><p id='sf276:5'><span class='verse-line'><span class='root'>arhantaṃ sugataṃ loke candramāḥ śaraṇaṃ gataḥ</span></span> 
-<span class='verse-line'><span class='root'>rāhoś candramasaṃ muñca buddhā lokānukampakāḥ //</span></span></p></blockquote>
-<p id='sf276:6'><span class='root'>bhagavān āha //</span></p>
-<p><span class='root'>tamonudaṃ taṃ nabhasi prabhākaraṃ virocanaṃ śukla<i>v</i>iśuddhavarcasam*</span>
-<span class='root'>rāho ś<i>a</i>śāṅkaṃ grasa māntarīkṣe praj<i>ā</i>pr<i>a</i>dīpaṃ drutam utsṛjainam* //</span></p>
-<p id='sf276:7'><span class='root'>atha rāhuṇā as<i>u</i>rendreṇa tvaritatvaritaṃ candramaṇḍalam utsṛṣṭam* ⟨/⟩</span>
-<span class='root'>tataḥ sa<i>ṃ</i>tvaramāṇo ‘sau rāhuś candram avāsṛ<i>jat*</i></span>
-<span class='root'><i>saṃsvinnagātro vya</i>thitaḥ saṃbhr<i>ānta āturo ya</i>thā //</span></p>
-<p id='sf276:8'><span class='root'>adrākṣīd baḍir vairocano <i>rāhuṇā</i> asurendreṇa tvaritatvaritaṃ candr<i>a</i>maṇḍala<i>m utsṛṣṭam* / dṛṣṭvā ca baḍi</i>r gāthāṃ babhāṣe //</span></p>
-<p id='sf276:9'><span class='root'>ki<i>ṃ</i> nu sa<i>ṃ</i>tv<i>aramāṇas</i> tv<i>aṃ</i> rāhuś candraṃ vimuñcasi ·</span>
-<span class='root'>saṃsvinnagātro vyathitaḥ saṃ<i>bhrānta āturo yathā</i> <i>//</i><span class='comment'>Cf. Pelliot Sanskrit bleu 449 Ac: /// ro yathā //</span></span></p>
-<p id='sf276:10'><span class='root'><i>rāhur avocat* //</i></span></p>
-<p><span class='root'><i>sa</i>ptadhā me sphalen mūrdhā <i>jīvan na sukha</i>m āp<i>nu</i>yāṃ</span>
-<span class='root'>ta<i>tra buddh</i>ābhigītena muñceyaṃ śaśinaṃ na cet*<span class='comment'>Cf. Pelliot Sanskrit bleu 449 Ac: rāhu prāha // saptadhā me sphal[e] mūrdhā</span></span></p>
-<p id='sf276:11'><span class='root'><i>baḍir vairocano ‘vocat* /</i></span>
-<span class='root'>x x x x x - - - x x x x madarśi<i>nāṃ</i></span>
-<span class='root'><i>teṣāṃ gāthābhigītena rāhuś candraṃ vimuñcati //</i><span class='comment'>Cf. Pelliot Sanskrit bleu 449 Ad: + + + + + .. .. .. .. .. .. .. (bh)i(g)itena muñce</span></span></p>
-<p id='sf276:12'><span class='root'><i>candrasūtraṃ samāptam* //</i></span></p></article>
+<article id='sf276'><header><h1 id='sf276:0'><segment>Candrasūtra</segment></h1></header>
+<p id='sf276:1'><segment>evaṃ mayā śrutam</segment>
+<segment>ekasama<supplied>yaṃ bhagavāñ</supplied> śrāvastyāṃ viharati jet<supplied>a</supplied>v<supplied>a</supplied>n<supplied>a</supplied> anāthapiṇḍad<supplied>ā</supplied>r<supplied>ā</supplied>m<supplied>e /</supplied></segment></p>
+<p id='sf276:2'><segment>tena khalu samayena rāhuṇā asurendreṇa sarvaṃ candramaṇḍalam āvṛtam*</segment>
+<supplied>/</supplied></p>
+<p id='sf276:3'><segment><supplied>atha</supplied> yā devatā tasmiṃ<supplied>ś</supplied> candramaṇḍala adhyuṣitā sā bhītā trast<supplied>ā</supplied> saṃvignā āhṛṣṭaromakūpā yena bhagavāṃs teno<supplied>pajagāma /</supplied> upetya bha<supplied>ga</supplied>v<supplied>a</supplied>tpādau śirasā <supplied>vanditvaikāṃ</supplied>te 'sthād ekāntasthitā sā devatā tasyāṃ velāyāṃ gāthā babhāṣe //</segment></p>
+<p id='sf276:4'><segment>buddhavīra namas te 'stu vipramuktāya sarvataḥ<comment>Ed. bhitā but MS reads bhītā</comment></segment>
+<segment>saṃbādhapratipannāsmi tasya me śaraṇaṃ bhava :<comment>Ed. buddha vīra</comment></segment></p>
+<blockquote class='gatha'><p id='sf276:5'><segment><span class='verse-line'>arhantaṃ sugataṃ loke candramāḥ śaraṇaṃ gataḥ</span></segment>
+<segment><span class='verse-line'>rāhoś candramasaṃ muñca buddhā lokānukampakāḥ //</span></segment></p></blockquote>
+<p id='sf276:6'><segment>bhagavān āha //</segment></p>
+<p><segment>tamonudaṃ taṃ nabhasi prabhākaraṃ virocanaṃ śukla<supplied>v</supplied>iśuddhavarcasam*</segment>
+<segment>rāho ś<supplied>a</supplied>śāṅkaṃ grasa māntarīkṣe praj<supplied>ā</supplied>pr<supplied>a</supplied>dīpaṃ drutam utsṛjainam* //</segment></p>
+<p id='sf276:7'><segment>atha rāhuṇā as<supplied>u</supplied>rendreṇa tvaritatvaritaṃ candramaṇḍalam utsṛṣṭam* ⟨/⟩</segment>
+<segment>tataḥ sa<supplied>ṃ</supplied>tvaramāṇo 'sau rāhuś candram avāsṛ<supplied>jat*</supplied></segment>
+<segment><supplied>saṃsvinnagātro vya</supplied>thitaḥ saṃbhr<supplied>ānta āturo ya</supplied>thā //</segment></p>
+<p id='sf276:8'><segment>adrākṣīd baḍir vairocano <supplied>rāhuṇā</supplied> asurendreṇa tvaritatvaritaṃ candr<supplied>a</supplied>maṇḍala<supplied>m utsṛṣṭam* / dṛṣṭvā ca baḍi</supplied>r gāthāṃ babhāṣe //</segment></p>
+<p id='sf276:9'><segment>ki<supplied>ṃ</supplied> nu sa<supplied>ṃ</supplied>tv<supplied>aramāṇas</supplied> tv<supplied>aṃ</supplied> rāhuś candraṃ vimuñcasi ·</segment>
+<segment>saṃsvinnagātro vyathitaḥ saṃ<supplied>bhrānta āturo yathā</supplied> <supplied>//</supplied><comment>Cf. Pelliot Sanskrit bleu 449 Ac: /// ro yathā //</comment></segment></p>
+<p id='sf276:10'><segment><supplied>rāhur avocat* //</supplied></segment></p>
+<p><segment><supplied>sa</supplied>ptadhā me sphalen mūrdhā <supplied>jīvan na sukha</supplied>m āp<supplied>nu</supplied>yāṃ</segment>
+<segment>ta<supplied>tra buddh</supplied>ābhigītena muñceyaṃ śaśinaṃ na cet*<comment>Cf. Pelliot Sanskrit bleu 449 Ac: rāhu prāha // saptadhā me sphal[e] mūrdhā</comment></segment></p>
+<p id='sf276:11'><segment><supplied>baḍir vairocano 'vocat* /</supplied></segment>
+<segment>x x x x x - - - x x x x madarśi<supplied>nāṃ</supplied></segment>
+<segment><supplied>teṣāṃ gāthābhigītena rāhuś candraṃ vimuñcati //</supplied><comment>Cf. Pelliot Sanskrit bleu 449 Ad: + + + + + .. .. .. .. .. .. .. (bh)i(g)itena muñce</comment></segment></p>
+<p id='sf276:12'><segment><supplied>candrasūtraṃ samāptam* //</supplied></segment></p></article>
 ```
 
 1. Now put each data type in a separate tab-separated column.
 2. Use `{}` placeholder for HTML in every segment.
-2. Replace inline HTML with nilakkhana
-3. Remove unneeded HTML `.root`, `.comment` etc. (because now data types are defined per column.)
+3. Remove unneeded HTML `segment`, `comment` etc. (because now data types are defined per column.)
 4. Assign segment numbers.
 
 That gives us something like:
@@ -112,29 +142,29 @@ That gives us something like:
 ```
 sf276:0.1	<article id='sf276'><header><h1>{}</h1></header>	Candrasūtra	
 sf276:1.1	<p>{}	evaṃ mayā śrutam	
-sf276:1.2	{}</p>	ekasama_yaṃ bhagavāñ_ śrāvastyāṃ viharati jet_a_v_a_n_a_ anāthapiṇḍad_ā_r_ā_m_e /_	
-sf276:2.1	<p>{}	tena khalu samayena rāhuṇā asurendreṇa sarvaṃ candramaṇḍalam āvṛtam* _/_</p>	
-sf276:3.1	<p>{}</p>	_atha_ yā devatā tasmiṃ_ś_ candramaṇḍala adhyuṣitā sā bhītā trast_ā_ saṃvignā āhṛṣṭaromakūpā yena bhagavāṃs teno_pajagāma /_ upetya bha_ga_v_a_tpādau śirasā _vanditvaikāṃ_te 'sthād ekāntasthitā sā devatā tasyāṃ velāyāṃ gāthā babhāṣe //	
+sf276:1.2	{}</p>	ekasama<supplied>yaṃ bhagavāñ</supplied> śrāvastyāṃ viharati jet<supplied>a</supplied>v<supplied>a</supplied>n<supplied>a</supplied> anāthapiṇḍad<supplied>ā</supplied>r<supplied>ā</supplied>m<supplied>e /</supplied>	
+sf276:2.1	<p>{}	tena khalu samayena rāhuṇā asurendreṇa sarvaṃ candramaṇḍalam āvṛtam* <supplied>/</supplied></p>	
+sf276:3.1	<p>{}</p>	<supplied>atha</supplied> yā devatā tasmiṃ<supplied>ś</supplied> candramaṇḍala adhyuṣitā sā bhītā trast<supplied>ā</supplied> saṃvignā āhṛṣṭaromakūpā yena bhagavāṃs teno<supplied>pajagāma /</supplied> upetya bha<supplied>ga</supplied>v<supplied>a</supplied>tpādau śirasā <supplied>vanditvaikāṃ</supplied>te 'sthād ekāntasthitā sā devatā tasyāṃ velāyāṃ gāthā babhāṣe //	
 sf276:4.1	<p>{}	buddhavīra namas te 'stu vipramuktāya sarvataḥ	Ed. bhitā but MS reads bhītā
 sf276:4.2	{}</p>	saṃbādhapratipannāsmi tasya me śaraṇaṃ bhava :	Ed. buddha vīra
 sf276:5.1	<blockquote class='gatha'><p><span class='verse-line'>{}</span>	arhantaṃ sugataṃ loke candramāḥ śaraṇaṃ gataḥ 	
 sf276:5.2	<span class='verse-line'>{}</span></p></blockquote>	rāhoś candramasaṃ muñca buddhā lokānukampakāḥ //	
 sf276:6.1	<p>{}</p>	bhagavān āha //	
-sf276:6.2	<p>{}	tamonudaṃ taṃ nabhasi prabhākaraṃ virocanaṃ śukla_v_iśuddhavarcasam*	
-sf276:6.3	{}</p>	rāho ś_a_śāṅkaṃ grasa māntarīkṣe praj_ā_pr_a_dīpaṃ drutam utsṛjainam* //	
-sf276:7.1	<p>{}	atha rāhuṇā as_u_rendreṇa tvaritatvaritaṃ candramaṇḍalam utsṛṣṭam* /	
-sf276:7.2	{}	tataḥ sa_ṃ_tvaramāṇo 'sau rāhuś candram avāsṛ_jat*_	
-sf276:7.3	{}</p>	_saṃsvinnagātro vya_thitaḥ saṃbhr_ānta āturo ya_thā //	
-sf276:8.1	<p>{}</p>	adrākṣīd baḍir vairocano _rāhuṇā_ asurendreṇa tvaritatvaritaṃ candr_a_maṇḍala_m utsṛṣṭam* / dṛṣṭvā ca baḍi_r gāthāṃ babhāṣe //	
-sf276:9.1	<p>{}	ki_ṃ_ nu sa_ṃ_tv_aramāṇas_ tv_aṃ_ rāhuś candraṃ vimuñcasi ·	
-sf276:9.2	{}</p>	saṃsvinnagātro vyathitaḥ saṃ_bhrānta āturo yathā_ _//_	Cf. Pelliot Sanskrit bleu 449 Ac: /// ro yathā //
-sf276:10.1	<p>{}</p>	_rāhur avocat* //_	
-sf276:10.2	<p>{}	_sa_ptadhā me sphalen mūrdhā _jīvan na sukha_m āp_nu_yāṃ	
-sf276:10.3	{}</p>	ta_tra buddh_ābhigītena muñceyaṃ śaśinaṃ na cet*	Cf. Pelliot Sanskrit bleu 449 Ac: rāhu prāha // saptadhā me sphal[e] mūrdhā
-sf276:11.1	<p>{}	_baḍir vairocano 'vocat* /_	
-sf276:11.2	{}	x x x x x - - - x x x x madarśi_nāṃ_	
-sf276:11.3	{}</p>	_teṣāṃ gāthābhigītena rāhuś candraṃ vimuñcati //_	Cf. Pelliot Sanskrit bleu 449 Ad: + + + + + .. .. .. .. .. .. .. (bh)i(g)itena muñce
-sf276:12.1	<p>{}</p></article>	_candrasūtraṃ samāptam* //_	
+sf276:6.2	<p>{}	tamonudaṃ taṃ nabhasi prabhākaraṃ virocanaṃ śukla<supplied>v</supplied>iśuddhavarcasam*	
+sf276:6.3	{}</p>	rāho ś<supplied>a</supplied>śāṅkaṃ grasa māntarīkṣe praj<supplied>ā</supplied>pr<supplied>a</supplied>dīpaṃ drutam utsṛjainam* //	
+sf276:7.1	<p>{}	atha rāhuṇā as<supplied>u</supplied>rendreṇa tvaritatvaritaṃ candramaṇḍalam utsṛṣṭam* /	
+sf276:7.2	{}	tataḥ sa<supplied>ṃ</supplied>tvaramāṇo 'sau rāhuś candram avāsṛ<supplied>jat*</supplied>	
+sf276:7.3	{}</p>	<supplied>saṃsvinnagātro vya</supplied>thitaḥ saṃbhr<supplied>ānta āturo ya</supplied>thā //	
+sf276:8.1	<p>{}</p>	adrākṣīd baḍir vairocano <supplied>rāhuṇā</supplied> asurendreṇa tvaritatvaritaṃ candr<supplied>a</supplied>maṇḍala<supplied>m utsṛṣṭam* / dṛṣṭvā ca baḍi</supplied>r gāthāṃ babhāṣe //	
+sf276:9.1	<p>{}	ki<supplied>ṃ</supplied> nu sa<supplied>ṃ</supplied>tv<supplied>aramāṇas</supplied> tv<supplied>aṃ</supplied> rāhuś candraṃ vimuñcasi ·	
+sf276:9.2	{}</p>	saṃsvinnagātro vyathitaḥ saṃ<supplied>bhrānta āturo yathā</supplied> <supplied>//</supplied>	Cf. Pelliot Sanskrit bleu 449 Ac: /// ro yathā //
+sf276:10.1	<p>{}</p>	<supplied>rāhur avocat* //</supplied>	
+sf276:10.2	<p>{}	<supplied>sa</supplied>ptadhā me sphalen mūrdhā <supplied>jīvan na sukha</supplied>m āp<supplied>nu</supplied>yāṃ	
+sf276:10.3	{}</p>	ta<supplied>tra buddh</supplied>ābhigītena muñceyaṃ śaśinaṃ na cet*	Cf. Pelliot Sanskrit bleu 449 Ac: rāhu prāha // saptadhā me sphal[e] mūrdhā
+sf276:11.1	<p>{}	<supplied>baḍir vairocano 'vocat* /</supplied>	
+sf276:11.2	{}	x x x x x - - - x x x x madarśi<supplied>nāṃ</supplied>	
+sf276:11.3	{}</p>	<supplied>teṣāṃ gāthābhigītena rāhuś candraṃ vimuñcati //</supplied>	Cf. Pelliot Sanskrit bleu 449 Ad: + + + + + .. .. .. .. .. .. .. (bh)i(g)itena muñce
+sf276:12.1	<p>{}</p></article>	<supplied>candrasūtraṃ samāptam* //</supplied>	
 ```
 
 Okay, now we can separate each data type.
@@ -177,29 +207,29 @@ Okay, now we can separate each data type.
 {
   "sf276:0.1": "Candrasūtra",
   "sf276:1.1": "evaṃ mayā śrutam",
-  "sf276:1.2": "ekasama_yaṃ bhagavāñ_ śrāvastyāṃ viharati jet_a_v_a_n_a_ anāthapiṇḍad_ā_r_ā_m_e /_",
-  "sf276:2.1": "tena khalu samayena rāhuṇā asurendreṇa sarvaṃ candramaṇḍalam āvṛtam* _/_</p>",
-  "sf276:3.1": "_atha_ yā devatā tasmiṃ_ś_ candramaṇḍala adhyuṣitā sā bhītā trast_ā_ saṃvignā āhṛṣṭaromakūpā yena bhagavāṃs teno_pajagāma /_ upetya bha_ga_v_a_tpādau śirasā _vanditvaikāṃ_te 'sthād ekāntasthitā sā devatā tasyāṃ velāyāṃ gāthā babhāṣe //",
+  "sf276:1.2": "ekasama<supplied>yaṃ bhagavāñ</supplied> śrāvastyāṃ viharati jet<supplied>a</supplied>v<supplied>a</supplied>n<supplied>a</supplied> anāthapiṇḍad<supplied>ā</supplied>r<supplied>ā</supplied>m<supplied>e /</supplied>",
+  "sf276:2.1": "tena khalu samayena rāhuṇā asurendreṇa sarvaṃ candramaṇḍalam āvṛtam* <supplied>/</supplied></p>",
+  "sf276:3.1": "<supplied>atha</supplied> yā devatā tasmiṃ<supplied>ś</supplied> candramaṇḍala adhyuṣitā sā bhītā trast<supplied>ā</supplied> saṃvignā āhṛṣṭaromakūpā yena bhagavāṃs teno<supplied>pajagāma /</supplied> upetya bha<supplied>ga</supplied>v<supplied>a</supplied>tpādau śirasā <supplied>vanditvaikāṃ</supplied>te 'sthād ekāntasthitā sā devatā tasyāṃ velāyāṃ gāthā babhāṣe //",
   "sf276:4.1": "buddhavīra namas te 'stu vipramuktāya sarvataḥ",
   "sf276:4.2": "saṃbādhapratipannāsmi tasya me śaraṇaṃ bhava :",
   "sf276:5.1": "arhantaṃ sugataṃ loke candramāḥ śaraṇaṃ gataḥ ",
   "sf276:5.2": "rāhoś candramasaṃ muñca buddhā lokānukampakāḥ //",
   "sf276:6.1": "bhagavān āha //",
-  "sf276:6.2": "tamonudaṃ taṃ nabhasi prabhākaraṃ virocanaṃ śukla_v_iśuddhavarcasam*",
-  "sf276:6.3": "rāho ś_a_śāṅkaṃ grasa māntarīkṣe praj_ā_pr_a_dīpaṃ drutam utsṛjainam* //",
-  "sf276:7.1": "atha rāhuṇā as_u_rendreṇa tvaritatvaritaṃ candramaṇḍalam utsṛṣṭam* /",
-  "sf276:7.2": "tataḥ sa_ṃ_tvaramāṇo 'sau rāhuś candram avāsṛ_jat*_",
-  "sf276:7.3": "_saṃsvinnagātro vya_thitaḥ saṃbhr_ānta āturo ya_thā //",
-  "sf276:8.1": "adrākṣīd baḍir vairocano _rāhuṇā_ asurendreṇa tvaritatvaritaṃ candr_a_maṇḍala_m utsṛṣṭam* / dṛṣṭvā ca baḍi_r gāthāṃ babhāṣe //",
-  "sf276:9.1": "ki_ṃ_ nu sa_ṃ_tv_aramāṇas_ tv_aṃ_ rāhuś candraṃ vimuñcasi ·",
-  "sf276:9.2": "saṃsvinnagātro vyathitaḥ saṃ_bhrānta āturo yathā_ _//_",
-  "sf276:10.1": "_rāhur avocat* //_",
-  "sf276:10.2": "_sa_ptadhā me sphalen mūrdhā _jīvan na sukha_m āp_nu_yāṃ",
-  "sf276:10.3": "ta_tra buddh_ābhigītena muñceyaṃ śaśinaṃ na cet*",
-  "sf276:11.1": "_baḍir vairocano 'vocat* /_",
-  "sf276:11.2": "x x x x x - - - x x x x madarśi_nāṃ_",
-  "sf276:11.3": "_teṣāṃ gāthābhigītena rāhuś candraṃ vimuñcati //_",
-  "sf276:12.1": "_candrasūtraṃ samāptam* //_"
+  "sf276:6.2": "tamonudaṃ taṃ nabhasi prabhākaraṃ virocanaṃ śukla<supplied>v</supplied>iśuddhavarcasam*",
+  "sf276:6.3": "rāho ś<supplied>a</supplied>śāṅkaṃ grasa māntarīkṣe praj<supplied>ā</supplied>pr<supplied>a</supplied>dīpaṃ drutam utsṛjainam* //",
+  "sf276:7.1": "atha rāhuṇā as<supplied>u</supplied>rendreṇa tvaritatvaritaṃ candramaṇḍalam utsṛṣṭam* /",
+  "sf276:7.2": "tataḥ sa<supplied>ṃ</supplied>tvaramāṇo 'sau rāhuś candram avāsṛ<supplied>jat*</supplied>",
+  "sf276:7.3": "<supplied>saṃsvinnagātro vya</supplied>thitaḥ saṃbhr<supplied>ānta āturo ya</supplied>thā //",
+  "sf276:8.1": "adrākṣīd baḍir vairocano <supplied>rāhuṇā</supplied> asurendreṇa tvaritatvaritaṃ candr<supplied>a</supplied>maṇḍala<supplied>m utsṛṣṭam* / dṛṣṭvā ca baḍi</supplied>r gāthāṃ babhāṣe //",
+  "sf276:9.1": "ki<supplied>ṃ</supplied> nu sa<supplied>ṃ</supplied>tv<supplied>aramāṇas</supplied> tv<supplied>aṃ</supplied> rāhuś candraṃ vimuñcasi ·",
+  "sf276:9.2": "saṃsvinnagātro vyathitaḥ saṃ<supplied>bhrānta āturo yathā</supplied> <supplied>//</supplied>",
+  "sf276:10.1": "<supplied>rāhur avocat* //</supplied>",
+  "sf276:10.2": "<supplied>sa</supplied>ptadhā me sphalen mūrdhā <supplied>jīvan na sukha</supplied>m āp<supplied>nu</supplied>yāṃ",
+  "sf276:10.3": "ta<supplied>tra buddh</supplied>ābhigītena muñceyaṃ śaśinaṃ na cet*",
+  "sf276:11.1": "<supplied>baḍir vairocano 'vocat* /</supplied>",
+  "sf276:11.2": "x x x x x - - - x x x x madarśi<supplied>nāṃ</supplied>",
+  "sf276:11.3": "<supplied>teṣāṃ gāthābhigītena rāhuś candraṃ vimuñcati //</supplied>",
+  "sf276:12.1": "<supplied>candrasūtraṃ samāptam* //</supplied>"
 }
 ```
 
