@@ -9,9 +9,9 @@ Nonetheless, even if a full standoff spec for text is employed, it will still ha
 When preparing texts with inline text-critical markup:
 
 1. mark each segment with `<segment> … </segment>`
-2. do not use `<p>` tags, instead use `<paragraph> … </paragraph>`
-3. run `tidy --doctype html5 --output-html 1 --tidy-mark 0 --quiet 1 --output-encoding utf8 -w 0 --show-warnings 0 --new-blocklevel-tags paragraph,segment -m  *.html`
-4. convert `<paragraph>` back to `<p>`.
+2. do not use `<p>` or `<hX>` tags, instead use `<paragraph> … </paragraph>` and `<heading1>`, etc.
+3. run `tidy –doctype html5 –output-html 1 –tidy-mark 0 –quiet 1 –output-encoding utf8 -w 0 –show-warnings 0 –new-blocklevel-tags paragraph,segment,heading1,heading2,heading3,heading4,heading5,heading6 -m  *.html`
+4. convert `<paragraph>` back to `<p>` and `<headingX>` back to `<hX>`.
 
 This method works for all inline markup, whether standard tags such as `<i>`, spans with classes, or custom tags such as `<supplied>` so long as they are declared to HTML tidy (`--new-inline-tags supplied`). I recommend using custom tags; the browser will recognize them as “unknown elements” and treat them like a span.
 
@@ -89,12 +89,12 @@ HTML tidy will wrap up overlapping tags, like a browser. But unlike the browser,
 
 Each `<supplied>` is closed before the `</segment>`, and there’s no funny business with unwrapoped content or extra tags. Cool.
 
-But wait! Now the `<p>` tags are a problem, because you can’t nest a block-level element inside `<p>`. (It’s a whole thing. Other block-level tags like lists, and `<blockquote>` should be okay, as they are not [phrasing content](https://html.spec.whatwg.org/multipage/dom.html#phrasing-content-2). `<hX>` is unfortunately not okay, so change to `<heading1>` etc.)
+But wait! Now the `<p>` tags are a problem, because you can’t nest a block-level element inside `<p>`. It’s a whole thing. Most block-level tags like lists, and `<blockquote>` are okay, as they are not [phrasing content](https://html.spec.whatwg.org/multipage/dom.html#phrasing-content-2). `<h1>`, `<h2>` etc. are unfortunately not okay, so change to `<heading1>`, `<heading2>` etc.
 
 Let us then embrace the chaos: change `<p>` to `<paragraph>`, then run:
 
 ```
-tidy --doctype html5 --output-html 1 --tidy-mark 0 --quiet 1 --output-encoding utf8 -w 0 --show-warnings 0 --new-blocklevel-tags paragraph,segment,heading1 --new-inline-tags supplied,comment -m  test.html
+tidy –doctype html5 –output-html 1 –tidy-mark 0 –quiet 1 –output-encoding utf8 -w 0 –show-warnings 0 –new-blocklevel-tags paragraph,segment,heading1,heading2,heading3,heading4,heading5,heading6 –new-inline-tags supplied,comment -m  test.html
 ```
 
 This outputs:
