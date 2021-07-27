@@ -6,7 +6,7 @@ Nonetheless, even if a full standoff spec for text is employed, it will still ha
 
 ## legacy HTML
 
-Consider the following case (using a paragraph from sf78 as example). Assume `<i>` tag is any sort of special text-critical markup (in this case it stands for "supplied").
+Consider the following case (using a paragraph from sf78 as example). Assume `<i>` tag is any sort of special text-critical markup (in this case it stands for “supplied”).
 
 ```
 <p>
@@ -18,7 +18,7 @@ This is unproblematic, because the inline `<i>` tags do not cross the `<p>` boun
 
 ## Bilara 
 
-For Bilara texts, when presented on the web, each segment is wrapped in a `<span class='segment'>`. In fact each segment has multiple spans, for example, "segment", "root", "text". But fopr simplicity let's just consider it wrapped in a single span.
+For Bilara texts, when presented on the web, each segment is wrapped in a `<span class='segment'>`. In fact each segment has multiple spans, for example, “segment”, “root”, “text”. But fopr simplicity let’s just consider it wrapped in a single span.
 
 If we divide the paragraph we get the following segments.
 
@@ -32,7 +32,7 @@ If we divide the paragraph we get the following segments.
 
 Here the first `<i>` tag is contained within the segment, no problems. The second `<i>` tag opens near the end of the first segment, and continues into the second segment. The next `<i>` tag likewise overlaps the segment boundary.
 
-Let's apply some styles for fun.
+Let’s apply some styles for fun.
 
 ```
 i {
@@ -44,9 +44,11 @@ outline:  2px dotted red;
 }
 ``` 
 
-If you open that up in a browser, you'll see that it doesn't handle it correctly. The `<i>` styles work across the segment boundaries, but the segments, surrounded by dotted outline, don't apply where they follow a `</i>` within the segment.  Yikes!
+If you open that up in a browser, you’ll see that it doesn’t handle it correctly. The `<i>` styles work across the segment boundaries, but the segments, surrounded by dotted outline, don’t apply where they follow a `</i>` within the segment.  Yikes!
 
-Here's what the browser is doing to make this problem.
+![](https://ibb.co/Ws1h9CT)
+
+Here’s what the browser is doing to make this problem.
 
 ```
 <p>
@@ -58,7 +60,7 @@ Here's what the browser is doing to make this problem.
 
 As you can see, it closes the segment span before the `<i>`: `<span class="segment">upetya bhaga</span></i>vatpā<i>da`
 
-Let's break it some more! Add to your styles:
+Let’s break it some more! Add to your styles:
 
 ```
 .segment{display: block}
