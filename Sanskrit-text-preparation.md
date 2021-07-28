@@ -1,13 +1,19 @@
 Here is an outline of the steps for preparing a Sanskrit text for translation on Bilara.
 
-## prepare HTML
 
->Let's first define some terms: 
->- properHTML is the HTML that ends up in the Bilara HTML files.
->- inlineHTML is any HTML included inside segments, such as `<i>`, `<supplied>`, etc.   
->   - Lists of possible inlineHTML tags are found [here](https://suttacentral.net/zz3/zz/test) and [here](https://suttacentral.net/zz1/zz/test). However, **always use custom tags rather than classes**.
->- fakeHTML is any HTML that is not included in the final output but merely structures content.     
->   - Use these custom tags: `<segment>`,`<root>`, `<translation>`, `<reference>`, `<comment>`, `<variant>`.
+## define terms
+
+Let's first define some terms: 
+- **properHTML** is the HTML that ends up in the Bilara HTML files.
+- **inlineHTML** is any HTML included inside segments, such as `<i>`, `<supplied>`, etc.   
+   - Lists of possible inlineHTML tags are found [here](https://suttacentral.net/zz3/zz/test) and [here](https://suttacentral.net/zz1/zz/test). However, **always use custom tags rather than classes**.
+- **fakeHTML** is any HTML that is not included in the final output but merely structures content.     
+   - Use these custom tags: `<segment>`,`<root>`, `<translation>`, `<reference>`, `<comment>`, `<variant>`.
+
+![](https://raw.githubusercontent.com/suttacentral/demo/master/Screenshot%20from%202021-07-29%2008-48-06.png)
+
+
+## prepare HTML
 
 1. Select a source text. 
    - Let’s assume our text is the Candrasūtra.
