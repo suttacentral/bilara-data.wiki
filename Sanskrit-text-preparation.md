@@ -22,6 +22,9 @@ Here is an outline of the steps for preparing a Sanskrit text for translation on
 5. Make an HTML file from a local copy of the text.
 6. Delete all front and end matter, including metadata etc.
 7. Ensure the HTML file is well-structured with appropriate heading and `<p>` tags. Occasionally other semantic tags such as lists might be used. Ensure each text is wrapped in `<article id='uid'>`, and each `<h1>` is wrapped in `<header>`.
+8. Niceties: add the following where appropriate.
+   - wrap in span: `<span class='evam'>evam mayā śrutam</span>`
+   - add class to paragraph for remarks at end of sutra, etc: `<p class='end'>śarabha iti sūtraṃ</p>`
 10. Make sure all HTML uses `'single quotes'`. 
 11. Any text-critical markup or plain-text marks must be replaced with inlineHTML. 
     - Where meaning of markup is unclear, consult old SC versions.
@@ -195,13 +198,7 @@ From here, we should be able to hand it over to bilara i/o. Save the file in `.s
 ./sheet_import.py sf276.tsv
 ```
 
-Good to go.
-
-***
-
-**Doing it the boring way, hopefully not needed!**
-
-We can separate each data type.
+Good to go. This will automatically separate the content types and place them in the correct folder.
 
 `/html/sf276.json`
 
