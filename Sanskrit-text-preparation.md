@@ -13,7 +13,7 @@ Let's first define some terms:
 ![](https://raw.githubusercontent.com/suttacentral/demo/master/Screenshot%20from%202021-07-29%2008-48-06.png)
 
 
-## prepare HTML
+## prepare HTML: responsibility of Sanskrit editor
 
 1. Select a source text. 
    - Let’s assume our text is the Candrasūtra.
@@ -120,9 +120,9 @@ This will produce an HTML file something like the following.
 
 ```
 
-## prepare for bilara i/o
+## prepare for bilara i/o: responsibility of automated script
 
-The HTML file must now be split into separate files, each with a single type of data, and each numbered with the same segments. Our utility bilara i/o is designed to do just that. So let's put the file in a form bilara i/o can consume.
+The HTML file must now be split into separate JSON files, each with a single type of data, and each numbered with the same segments. Our utility bilara i/o is designed to do just that. So let's put the file in a form bilara i/o can consume.
 
 1. Get rid of document-level HTML.
 2. Put each segment on a separate line. `<segment>` tags and all content are wrapped in whatever properHTML there is.
