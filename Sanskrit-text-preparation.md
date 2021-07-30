@@ -78,8 +78,8 @@ This will produce an HTML file something like the following.
 </p>
 <blockquote class='gatha'>
 <p>
-<segment><root><span class='verse-line'>arhantaṃ sugataṃ loke candramāḥ śaraṇaṃ gataḥ</span></root></segment>
-<segment><root><span class='verse-line'>rāhoś candramasaṃ muñca buddhā lokānukampakāḥ //</span></root></segment>
+<span class='verse-line'><segment><root>arhantaṃ sugataṃ loke candramāḥ śaraṇaṃ gataḥ</root></segment></span>
+<span class='verse-line'><segment><root><span class='verse-line'>rāhoś candramasaṃ muñca buddhā lokānukampakāḥ //</root></segment></span>
 </p>
 </blockquote>
 <p>
@@ -117,7 +117,6 @@ This will produce an HTML file something like the following.
 <segment><root><supplied>candrasūtraṃ samāptam* //</supplied></root></segment>
 </p>
 </article>
-
 ```
 
 ## prepare for bilara i/o: responsibility of automated script
