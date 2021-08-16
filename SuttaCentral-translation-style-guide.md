@@ -56,9 +56,10 @@ Following are the conventions for English. Conventions for quote marks, dashes, 
     - En-dash indicates range usually of numbers (AN 3.43–7)
     - Em-dash indicates a break in a sentence—like this.
 - Dashes never take a space on either side.
-- Always use “proper curly quote marks” not "straight quotes".
+- **Always use “proper curly quote marks” (as appropriate for your language), not "straight quotes".**
 - One space after period.
 - Never use double spaces anywhere.
+- Never input newlines or no-break spaces.
 - No space before .?!:;
 - Use the [Oxford comma](https://en.wikipedia.org/wiki/Serial_comma).
 - Use proper conventions for capitalization for names.
