@@ -30,6 +30,7 @@ muids defines the suffix of the file, which will be joined with the uid from the
 
 For convenience and consistency, it's possible to store configuration in the `bilara-io/config` folder, and when the `-c/--create` flag is used but a `--config` flag is not used, it will look in the config folder for a config file that matches the filename. For example if you are importing a spreadsheet `sf276.tsv` it would look for a config called either `sf276.json` or `sf.json`. Storing the config will help to maintain consistency. It is also possible to explicitly define the config file using the `--config` flag.
 
+Example command:
 
 ```bash
 ./sheet-import.py sf276.tsv -c
