@@ -22,13 +22,18 @@ Readability is the ease with which a reader can understand a written text.
 
 - Simplify vocabulary.
 - Use short sentences.
-- Construct sentences so that the primary meaning is at the start.
+- Put the primary meaning of a sentence at the start, especially in the case of longer sentences, which are hard to parse by those who read word-by-word—such as many who speak English as a second language—so if the main point of the sentence is only revealed at the end, they have already forgotten the beginning; and even for those who read English natively and quickly, it is normal to scan the beginnings of sentences to grasp the basic meaning.
+    - But yeah, don’t write sentences like that. Fewer than 25 words/sentence is good.
 - Avoid ambiguity or unclarity.
 - Avoid obscure or overly colloquial usages.
 - Punctuate carefully.
 - Read text aloud to see if it flows.
 
 https://en.wikipedia.org/wiki/Readability
+
+The UK government website has some excellent guidelines for readability.
+
+https://www.gov.uk/guidance/content-design/writing-for-gov-uk
 
 I recommend using no Pali or Sanskrit words in your translation. It is a translation, translate it.
 
