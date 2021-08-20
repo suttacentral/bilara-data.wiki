@@ -16,12 +16,12 @@ It is also possible to run `sheet-import.py` in create mode, which creates new f
   "muids": {
     "comment": "comment",
     "html": "html",
-    "root": "root-skt"
+    "root": "root-san"
   },
   "paths": {
     "comment": "comment/en/",
-    "html": "html/skt/sf/",
-    "root": "root/skt/sf/"
+    "html": "html/san/sf/",
+    "root": "root/san/sf/"
   }
 }
 ```
