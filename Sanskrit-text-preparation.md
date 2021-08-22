@@ -5,7 +5,7 @@ Here is an outline of the steps for preparing a Sanskrit text for translation on
 
 Let's first define some terms: 
 - **properHTML** is the HTML that ends up in the Bilara HTML files.
-- **inlineHTML** is any HTML included inside segments, such as `<i>`, `<supplied>`, etc.   
+- **inlineHTML** is any HTML included inside segments, such as `<i>`, `<supplied>`, etc. These tags end up inside the Bilara root files.
    - Lists of possible inlineHTML tags are found [here](https://suttacentral.net/zz3/zz/test) and [here](https://suttacentral.net/zz1/zz/test). However, **always use custom tags rather than classes**.
 - **fakeHTML** is any HTML that is not included in the final output but merely structures content.     
    - Use these custom tags: `<segment>`,`<root>`, `<translation>`, `<reference>`, `<comment>`, `<variant>`.
@@ -15,13 +15,15 @@ Let's first define some terms:
 
 ## prepare HTML: responsibility of Sanskrit editor
 
+**Note:** Keep the git repo clean. As a general rule, the only content that should be committed are the source files and the final product, nothing in-between.
+
 1. Select a source text. 
    - Let’s assume our text is the Candrasūtra.
 2. If the text is already on SC, identify it by its project and UID. 
    - project = `sf`, UID = `sf276`
    - If it is not on SC, assign a project and UID.
 3. Add the folder named with the SC UID to the appropriate project in `publication-sources`.
-   - `bilara-data/.publication-sources/sf/sf276`
+   - https://github.com/suttacentral/bilara-data/tree/unpublished/.publication-sources
 4. Copy the source file or files to the folder. 
    - Keep the original file name: `sa_candrasUtra.xml`
    - Any kind of content can be added to this folder.
@@ -33,14 +35,14 @@ Let's first define some terms:
    - add class to paragraph for remarks at end of sutra, etc: `<p class='end'>śarabha iti sūtraṃ</p>`
 10. Make sure all HTML uses `'single quotes'`. 
 11. Any text-critical markup or plain-text marks must be replaced with inlineHTML. 
-    - Where meaning of markup is unclear, consult old SC versions.
+    - Where meaning of markup is unclear, refer back to orginal printed edition ideally, else consult old SC versions.
 11. Create segments. 
     - Typically, use punctuation as the basis, then refine it by an initial reading of the text. It is much more efficient to get the segmenting right now than fix it later!
 12. Wrap segments in `<segment>`.
     - All properHTML is outside `<segment>`.
 8. Make sure all content inside `<segment>` is wrapped in fakeHTML tags as `<root>`, `<translation>`, `<reference>`, `<comment>`, or `<variant>`.
 
-What we end up with is the properHTML, most commonly `<p>`, as parent to `<segment>`, which is parent to sibling fakeHTML tags.
+What we end up with is the properHTML, most commonly `<p>`, as parent to the fakeHTML `<segment>`, which is parent to sibling fakeHTML tags.
 
 ```
 <p>
@@ -126,8 +128,6 @@ The HTML file must now be split into separate JSON files, each with a single typ
 1. Get rid of document-level HTML.
 2. Put each segment on a separate line. `<segment>` tags and all content are wrapped in whatever properHTML there is.
     - `<properHTML><segment> … </segment></properHTML>`
-3. Assign segment numbers. [See spec for details](https://github.com/suttacentral/bilara-data/wiki/Bilara-segment-number-spec).
-    - (Alternatively, create segment numbers when creating TSV file.)
 
 ```
 <article id='sf276'><header><h1 id='sf276:0.1'><segment>Candrasūtra</segment></h1></header>
@@ -158,6 +158,8 @@ The HTML file must now be split into separate JSON files, each with a single typ
 ```
 
 Now let's make a TSV file!
+
+For this we use …
 
 1. Put each data type in a separate tab-separated column.
 2. The first row has column headers, 
@@ -197,10 +199,10 @@ sf276:13.3	{}</p>	<supplied>teṣāṃ gāthābhigītena rāhuś candraṃ vimu�
 sf276:14.1	<p>{}</p></article>	<supplied>candrasūtraṃ samāptam* //</supplied>	
 ```
 
-From here, we should be able to hand it over to bilara i/o. Save the file in `.scripts` and run: 
+From here, we should be able to hand it over to bilara i/o. Save the file in `.scripts/bilara-io/` and run: 
 
 ```
-./sheet_import.py sf276.tsv
+./sheet_import.py sf276.tsv -c
 ```
 
 Good to go. This will automatically separate the content types and place them in the correct folder.
