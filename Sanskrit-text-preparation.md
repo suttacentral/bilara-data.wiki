@@ -33,29 +33,18 @@ Let's first define some terms:
 8. Niceties: add the following where appropriate.
    - wrap in span: `<span class='evam'>evam mayā śrutam</span>`
    - add class to paragraph for remarks at end of sutra, etc: `<p class='end'>śarabha iti sūtraṃ</p>`
+   - likewise for verse of homage at start of sutra, etc: `<p class='namo'>namo buddhāya</p>`
 10. Make sure all HTML uses `'single quotes'`. 
 11. Any text-critical markup or plain-text marks must be replaced with inlineHTML. 
-    - Where meaning of markup is unclear, refer back to orginal printed edition ideally, else consult old SC versions.
+    - Where meaning of markup is unclear, refer back to original printed edition ideally, else consult old SC versions.
 11. Create segments. 
     - Typically, use punctuation as the basis, then refine it by an initial reading of the text. It is much more efficient to get the segmenting right now than fix it later!
 12. Wrap segments in `<segment>`.
     - All properHTML is outside `<segment>`.
 8. Make sure all content inside `<segment>` is wrapped in fakeHTML tags as `<root>`, `<translation>`, `<reference>`, `<comment>`, or `<variant>`.
+14. Follow instructions [here](https://github.com/suttacentral/bilara-data/wiki/Overlapping-(text-critical)-markup-in-Bilara) for running HTML tidy and eliminating overlapping markup.
 
-What we end up with is the properHTML, most commonly `<p>`, as parent to the fakeHTML `<segment>`, which is parent to sibling fakeHTML tags.
-
-```
-<p>
-    <segment>
-        <root>some root text</root>
-        <comment>what a nice root text</comment>
-    </segment>
-</p>
-```
-
-Now that our basic HTML is ready, let's finalize it. Follow instructions [here](https://github.com/suttacentral/bilara-data/wiki/Overlapping-(text-critical)-markup-in-Bilara) for running HTML tidy and eliminating overlapping markup.
-
-This will produce an HTML file something like the following.
+Here is an example HTML file for sf276.
 
 ```
 <article id='sf276'>
@@ -121,52 +110,20 @@ This will produce an HTML file something like the following.
 </article>
 ```
 
-## prepare for bilara i/o: responsibility of automated script
+## convert HTML to TSV
 
-The HTML file must now be split into separate JSON files, each with a single type of data, and each numbered with the same segments. Our utility bilara i/o is designed to do just that. So let's put the file in a form bilara i/o can consume.
+The next step is to create a TSV file. This will allow the data to be separated into its different types.
+
+For this we use Karl's bilara-html-tsv script, which is currently found here:
+
+https://github.com/sc-voice/bilara-html-tsv
 
 1. Get rid of document-level HTML.
-2. Put each segment on a separate line. `<segment>` tags and all content are wrapped in whatever properHTML there is.
-    - `<properHTML><segment> … </segment></properHTML>`
-
-```
-<article id='sf276'><header><h1 id='sf276:0.1'><segment>Candrasūtra</segment></h1></header>
-<p><segment id='sf276:1.1'><root>evaṃ mayā śrutam</root></segment>
-<segment id='sf276:1.2'><root>ekasama<supplied>yaṃ bhagavāñ</supplied> śrāvastyāṃ viharati jet<supplied>a</supplied>v<supplied>a</supplied>n<supplied>a</supplied> anāthapiṇḍad<supplied>ā</supplied>r<supplied>ā</supplied>m<supplied>e /</supplied></root></segment></p>
-<p><segment id='sf276:2.1'><root>tena khalu samayena rāhuṇā asurendreṇa sarvaṃ candramaṇḍalam āvṛtam*<supplied>/</supplied></root></segment></p>
-<p><segment id='sf276:3.1'><root><supplied>atha</supplied> yā devatā tasmiṃ<supplied>ś</supplied> candramaṇḍala adhyuṣitā sā bhītā trast<supplied>ā</supplied> saṃvignā āhṛṣṭaromakūpā yena bhagavāṃs teno<supplied>pajagāma /</supplied> upetya bha<supplied>ga</supplied>v<supplied>a</supplied>tpādau śirasā <supplied>vanditvaikāṃ</supplied>te 'sthād ekāntasthitā sā devatā tasyāṃ velāyāṃ gāthā babhāṣe //</root></segment></p>
-<p><segment id='sf276:4.1'><root>buddhavīra namas te 'stu vipramuktāya sarvataḥ</root><comment>Ed. bhitā but MS reads bhītā</comment></segment>
-<segment id='sf276:4.2'><root>saṃbādhapratipannāsmi tasya me śaraṇaṃ bhava :</root><comment>Ed. buddha vīra</comment></segment></p>
-<blockquote class='gatha.1'><p><segment id='sf276:5.1'><root><span class='verse-line.1'>arhantaṃ sugataṃ loke candramāḥ śaraṇaṃ gataḥ</span></root></segment>
-<segment id='sf276:5.2'><root><span class='verse-line.1'>rāhoś candramasaṃ muñca buddhā lokānukampakāḥ //</span></root></segment></p></blockquote>
-<p><segment id='sf276:6.1'><root>bhagavān āha //</root></segment></p>
-<p><segment id='sf276:7.1'><root>tamonudaṃ taṃ nabhasi prabhākaraṃ virocanaṃ śukla<supplied>v</supplied>iśuddhavarcasam*</root></segment>
-<segment id='sf276:7.2'><root>rāho ś<supplied>a</supplied>śāṅkaṃ grasa māntarīkṣe praj<supplied>ā</supplied>pr<supplied>a</supplied>dīpaṃ drutam utsṛjainam* //</root></segment></p>
-<p><segment id='sf276:8.1'><root>atha rāhuṇā as<supplied>u</supplied>rendreṇa tvaritatvaritaṃ candramaṇḍalam utsṛṣṭam* ⟨/⟩</root></segment>
-<segment id='sf276:8.2'><root>tataḥ sa<supplied>ṃ</supplied>tvaramāṇo 'sau rāhuś candram avāsṛ<supplied>jat*</supplied></root></segment>
-<segment id='sf276:8.3'><root><supplied>saṃsvinnagātro vya</supplied>thitaḥ saṃbhr<supplied>ānta āturo ya</supplied>thā //</root></segment></p>
-<p><segment id='sf276:9.1'><root>adrākṣīd baḍir vairocano <supplied>rāhuṇā</supplied> asurendreṇa tvaritatvaritaṃ candr<supplied>a</supplied>maṇḍala<supplied>m utsṛṣṭam* / dṛṣṭvā ca baḍi</supplied>r gāthāṃ babhāṣe //</root></segment></p>
-<p><segment id='sf276:10.1'><root>ki<supplied>ṃ</supplied> nu sa<supplied>ṃ</supplied>tv<supplied>aramāṇas</supplied> tv<supplied>aṃ</supplied> rāhuś candraṃ vimuñcasi ·</root></segment>
-<segment id='sf276:10.2'><root>saṃsvinnagātro vyathitaḥ saṃ<supplied>bhrānta āturo yathā</supplied> <supplied>//</supplied></root><comment>Cf. Pelliot Sanskrit bleu 449 Ac: /// ro yathā //</comment></segment></p>
-<p><segment id='sf276:11.1'><root><supplied>rāhur avocat* //</supplied></root></segment></p>
-<p><segment id='sf276:12.1'><root><supplied>sa</supplied>ptadhā me sphalen mūrdhā <supplied>jīvan na sukha</supplied>m āp<supplied>nu</supplied>yāṃ</root></segment>
-<segment id='sf276:12.2'><root>ta<supplied>tra buddh</supplied>ābhigītena muñceyaṃ śaśinaṃ na cet*</root><comment>Cf. Pelliot Sanskrit bleu 449 Ac: rāhu prāha // saptadhā me sphal[e] mūrdhā</comment></segment></p>
-<p><segment id='sf276:13.1'><root><supplied>baḍir vairocano 'vocat* /</supplied></root></segment>
-<segment id='sf276:13.2'><root>x x x x x - - - x x x x madarśi<supplied>nāṃ</supplied></root></segment>
-<segment id='sf276:13.3'><root><supplied>teṣāṃ gāthābhigītena rāhuś candraṃ vimuñcati //</supplied></root><comment>Cf. Pelliot Sanskrit bleu 449 Ad: + + + + + .. .. .. .. .. .. .. (bh)i(g)itena muñce</comment></segment></p>
-<p><segment id='sf276:14.1'><root><supplied>candrasūtraṃ samāptam* //</supplied></root></segment></p></article>
-```
-
-Now let's make a TSV file!
-
-For this we use …
-
-1. Put each data type in a separate tab-separated column.
+2. Run bilara-html-tsv, this creates a TSV file
 2. The first row has column headers, 
     - the first column header is `segment_id`.
     - the second column header is `html`. This contains the properHTML with `{}` as placeholder for `<segment>` content. If there is no properHTML, still use `{}`.
     - remaining column headers are identical to the names of the fakeHTML custom tags.
-3. Remove unneeded fakeHTML `<segment>`, `<comment>` etc. (because now data types are defined per column.)
 
 That gives us something like:
 
@@ -199,13 +156,19 @@ sf276:13.3	{}</p>	<supplied>teṣāṃ gāthābhigītena rāhuś candraṃ vimu�
 sf276:14.1	<p>{}</p></article>	<supplied>candrasūtraṃ samāptam* //</supplied>	
 ```
 
-From here, we should be able to hand it over to bilara i/o. Save the file in `.scripts/bilara-io/` and run: 
+## convert TSV to Bilara JSON
+
+From here, we hand it over to bilara i/o. If creating a new collection, we need to add the details to a config file. 
+
+https://github.com/suttacentral/bilara-data/tree/unpublished/.scripts/bilara-io/config
+
+Once config is defined, save the file in `.scripts/bilara-io/` and run: 
 
 ```
 ./sheet_import.py sf276.tsv -c
 ```
 
-Good to go. This will automatically separate the content types and place them in the correct folder.
+This will separate the content types and place them in the correct folders. Ready to translate!
 
 `/html/sf276.json`
 
