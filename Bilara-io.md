@@ -1,11 +1,21 @@
 Bilara IO refers to a utility that lives in the `.scripts/bilara-io` folder. It requires Python 3.6 or higher (see dependencies).
 
-`sheet-export.py` exports data from the json to a spreadsheet file.
-`sheet-import.py` imports data from a spreadsheet file to json.
+`sheet_export.py` exports data from the json to a spreadsheet file.
+`sheet_import.py` imports data from a spreadsheet file to json.
 
 Both utilities have help available by calling them with the `--help` argument.
 
-In general `sheet-import.py` expects to take a file that has been produced by `sheet-export.py` and it will update the files.
+In general `sheet_import.py` expects to take a file that has been produced by `sheet_export.py` and it will update the files.
+
+## Basic use
+
+- Make sure the bilara-data repo exists and is updated on the `unpublished` branch.
+- Create a `tsv` file from any text definable with a UID on SuttaCentral. Here it is Udana:
+    - `./sheet_export.py ud ud.tsv`
+- Make changes in a text editor, and/or import into a spreadsheet.
+- When ready, save and import:
+    - `./sheet_import.py ud.tsv`
+
 
 ## Create mode
 
@@ -33,7 +43,7 @@ For convenience and consistency, it's possible to store configuration in the `bi
 Example command:
 
 ```bash
-./sheet-import.py sf276.tsv -c
+./sheet_import.py sf276.tsv -c
 ```
 
 ## Dependencies
