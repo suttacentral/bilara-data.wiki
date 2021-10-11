@@ -1,4 +1,4 @@
-Bilara IO refers to a utility that lives in the `.scripts/bilara-io` folder.
+Bilara IO refers to a utility that lives in the `.scripts/bilara-io` folder. It requires Python 3.6 or higher (see dependencies).
 
 `sheet-export.py` exports data from the json to a spreadsheet file.
 `sheet-import.py` imports data from a spreadsheet file to json.
@@ -36,3 +36,16 @@ Example command:
 ./sheet-import.py sf276.tsv -c
 ```
 
+## Dependencies
+
+Bilara IO requires Python >= 3.6  and has no library dependencies for working with .csv and .tsv files.
+
+Many operating systems will now have at least Python 3.6 installed by default. Otherwise use a python environment manager such as pyenv.
+
+### Optional dependencies
+
+To import/export in formats other than .csv or .tsv requires that pyexcel be installed, along with its dependencies for the [desired file format](http://docs.pyexcel.org/en/latest/index.html#a-map-of-plugins-and-file-formats). For example to work with .odt files would require running something like:
+
+```
+pip3 install pyexcel pyexcel-ods3
+```
