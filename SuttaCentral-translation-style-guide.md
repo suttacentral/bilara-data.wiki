@@ -61,6 +61,8 @@ Following are the conventions for English. Conventions for quote marks, dashes, 
     - En-dash indicates range usually of numbers (AN 3.43–7)
     - Em-dash indicates a break in a sentence—like this.
 - Dashes never take a space on either side.
+- NEVER USE ALL CAPS. Use capital case as Appropriate.
+    - It is trivial for apps to reliably turn Capital Case into ALL CAPS, BUT it is hard or impossible to do the reverse.
 - **Always use “proper curly quote marks” (as appropriate for your language), not "straight quotes".**
 - One space after period.
 - Never use double spaces anywhere.
