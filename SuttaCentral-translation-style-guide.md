@@ -63,7 +63,7 @@ Following are the conventions for English. Conventions for quote marks, dashes, 
 - Dashes never take a space on either side.
 - NEVER USE ALL CAPS. Use capital case as Appropriate.
     - It is trivial for apps to reliably turn Capital Case into ALL CAPS, BUT it is hard or impossible to do the reverse.
-- **Always use “proper curly quote marks” (as appropriate for your language), not "straight quotes".**
+- Always use “proper curly quote marks” (as appropriate for your language), not "straight quotes".
 - One space after period.
 - Never use double spaces anywhere.
 - Never input newlines or no-break spaces.
