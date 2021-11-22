@@ -4,4 +4,3 @@ We should aim to minimize or eliminate inline HTML in bilara-data segments. Mark
 - `<cite>`
 - `<span class='subject'>` and similar
     - could use custom tag instead: `<subject>`
-- links, which have a richer semantic than markdown allows.
