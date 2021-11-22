@@ -68,12 +68,14 @@ Following are the conventions for English. Conventions for quote marks, dashes, 
 - Never use double spaces anywhere.
 - Never input newlines or no-break spaces.
 - No space before .?!:;
+- Never use [[square brackets]](https://discourse.suttacentral.net/t/false-precision-and-the-use-of-square-brackets-in-translation/5578) (except for [links](https://github.com/suttacentral/bilara-data/wiki/Nilakkhana-(markdown)-and-inline-HTML-in-bilara-data)).
 - Use the [Oxford comma](https://en.wikipedia.org/wiki/Serial_comma).
 - Use proper conventions for capitalization for names.
-- Bilara supports simple markdown:
+- Bilara supports simple markdown
     - `_underscore_` indicates a quoted word in another language, typically Pali.
     - `*asterisk*` indicates emphasis (italics).
     - `**double asterisk**` indicates strong emphasis (You probably don’t want to use this.)
+    - [Read this carefully for link syntax, especially in comments](https://github.com/suttacentral/bilara-data/wiki/Nilakkhana-(markdown)-and-inline-HTML-in-bilara-data).
 - Never include any artifacts in your translation such as line breaks, Word or other document formatting, HTML, or anything else. Just the text.
 
 |Common questions|How to fix|
