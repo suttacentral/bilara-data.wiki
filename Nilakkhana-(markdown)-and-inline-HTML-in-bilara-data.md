@@ -21,12 +21,23 @@ To make a link in Markdown, enclose the visible text in [square brackets], then 
 
 **Always use the exact segment number or sutta UID, nothing else!** Note that a sutta UID is all lowercase and has no spaces.
 
-Normally this should be enough. But here are some subtleties you may encounter:
+Normally this should be enough. But in some cases it may be convenient to display different text for the link. 
 
-- In some cases it may be convenient to display different text for the link. For example, the UIDs for Vinaya texts are long and unwieldy. In such cases, specify the exact display form in the square brackets. This will not be altered in any way.
-    - `[Pj 1:5.1.11](pli-tv-bu-vb-pj1:5.1.110)` becomes `<a href='/pli-tv-bu-vb-pj1/en/brahmali#5.1.11>Pj 1:5.1.11</a>`
-- If you wish to indicate a *range* of text, linkify the initial segment and final segment of the range.
-    - `[an9.14:11.1]()`–`[an9.14:11.11]()` (of course, you will use en-dash for ranges!)
+For example, the UIDs for Vinaya texts are long and unwieldy. In such cases, specify the exact display form in the square brackets. This will not be altered in any way.
+
+  - `[Pj 1:5.1.11](pli-tv-bu-vb-pj1:5.1.110)` becomes `<a href='/pli-tv-bu-vb-pj1/en/brahmali#5.1.11>Pj 1:5.1.11</a>`
+
+You can use the same approach to indicate a *range* of text. 
+
+  - `[AN 9.14:11.1–6](an9.14:11.1)` (of course, you will use en-dash for ranges!)
+
+Or a *section* of a larger text.
+
+  - `[DN 1:2](dn1:2.1.1)`
+
+In each of these cases, the URL (in round brackets) **must** be a valid segment number or sutta UID.
+
+As a general rule: don’t try to be clever. Do the simplest and most obvious thing.
 
 ## inline HTML
 
