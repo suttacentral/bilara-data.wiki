@@ -1,7 +1,7 @@
 _Guide for SuttaCentral translators using the Bilara translation app_
 ## Before you get started
 ### Style guide
-Before beginning translation, please read the [SuttaCentral translation style guide](https://github.com/suttacentral/bilara-data/wiki/SuttaCentral-translation-style-guide), written by Bhante Sujato.
+Before beginning translation, please read the [SuttaCentral translation style guide](https://github.com/suttacentral/bilara-data/wiki/SuttaCentral-translation-style-guide), written by Bhante Sujato. Also read the [Nilakkhana (markdown)](https://github.com/suttacentral/bilara-data/wiki/Nilakkhana-(markdown)-and-inline-HTML-in-bilara-data) guide.
 ### Getting help
 The SuttaCentral community is here to help!
 * If you have general questions (e.g. about the style guide), post them on the [SuttaCentral Discourse Forum](https://discourse.suttacentral.net/)
