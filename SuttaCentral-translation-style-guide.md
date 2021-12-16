@@ -24,7 +24,7 @@ Readability is the ease with which a reader can understand a written text.
 - Use short sentences.
 - Put the primary meaning of a sentence at the start, especially in the case of longer sentences, which are hard to parse by those who read word-by-word—such as many who speak English as a second language—so if the main point of the sentence is only revealed at the end, they have already forgotten the beginning; and even for those who read English natively and quickly, it is normal to scan the beginnings of sentences to grasp the basic meaning.
     - But yeah, don’t write sentences like that. Fewer than 25 words/sentence is good.
-- Avoid ambiguity or unclarity.
+- Assume the text means *something*. Just because *you* are unclear doesn’t mean the speaker of the text was unclear. Make a choice. Overall, the Suttas are obviously designed to express meaning clearly. So avoid ambiguity or unclarity, unless the text itself is *intentionally* ambiguous, such as a pun or play on words.
 - Avoid obscure or overly colloquial usages.
 - Punctuate carefully.
 - Read text aloud to see if it flows.
@@ -77,6 +77,47 @@ Following are the conventions for English. Conventions for quote marks, dashes, 
     - `**double asterisk**` indicates strong emphasis (You probably don’t want to use this.)
     - [Read this carefully for link syntax, especially in comments](https://github.com/suttacentral/bilara-data/wiki/Nilakkhana-(markdown)-and-inline-HTML-in-bilara-data).
 - Never include any artifacts in your translation such as line breaks, Word or other document formatting, HTML, or anything else. Just the text.
+
+## Comments
+
+Bilara provides a comment field, where you can make notes on translations. These are entirely optional, there is no need to add comments.
+
+You are responsible for your comments, and can choose to add them or not. Different comments are useful in different contexts, so while you may adapt other comments, don’t do so unthinkingly. Also, attribute them rather than making a direct translation. For example, say:
+
+> Bhikkhu Sujato notes that …
+
+You can easily add simple inline styles, cross references, and links to comments, see [the guide to nilakkhana](https://github.com/suttacentral/bilara-data/wiki/Nilakkhana-(markdown)-and-inline-HTML-in-bilara-data).
+
+As to the style of comments: a comment aims to help the reader understand the text or translation.
+
+### Do not
+
+- **⚠️ Do not use comments to expound your theories of Dhamma!** We are not offering you a personal platform for expression! That is what Discourse is for!
+- **⚠️ Do not promote other translators/scholars, or aggregate opinions.** There are lots of opinions about the Dhamma, this is not the place for them.
+- **⚠️ Do not “teach the controversy”.** If there are many interpretations of a passage, it requires more discussion than a comment can provide. Give a link.
+- **⚠️ Do not quote or paraphrase the commentary unless it is necessary to explain a translation choice**. Ensure the meaning of the text is clear in the translation.
+- **⚠️ Do not use comments to apologize for the text.** Eg., “the text says *bhikkhu* but the commentary says it includes lay meditators too!” Treat your readers with respect.
+- **⚠️ Do not use comments to make up for poor translation!** Never think, “This text is unclear, I’ll explain it in the notes.” Make it clear! Assume readers will read without notes. Notes should provide additional background and information, not act as a crutch for sloppy translation.
+
+### Do
+
+- Keep comments short. If you are writing more than two or three sentences, it’s an essay. Put it on Discourse or wherever and add a link.
+     - Comments do not have internal structures like lists or paragraphs.
+- Do your fact checking. Make sure comments are reliable.
+- Be disciplined. Make sure comments are clear and helpful.
+- Keep yourself out of it. It’s not about you, it’s about the text. Nevertheless, you may acknowledge if a choice is based on personal preference.
+- Maintain a neutral voice. 
+- Explain your translation choices. People compare translations, so it is helpful for them to know why your translation differs.
+- Add contextual information not in the text, such as background on the place or persons. But don’t just repeat commentarial stories. 
+- Give short explanations of doctrines where helpful.
+- Remember that suttas are not read sequentially on the web, so repeating notes is okay.
+- Add cross references.
+- Compare with Chinese or other sources.
+- Read and re-read your comments to make sure they are well-written and clear. Comments should be glanceable; check a fact and move on.
+
+
+
+
 
 |Common questions|How to fix|
 |---|---|
