@@ -55,7 +55,7 @@ Once you have contacted SuttaCentral and discussed the texts you wish to transla
 
 [[images/search-replace.png]]
 ### Requesting peer review
-The SuttaCentral community is here to help! If you are seeking a peer to review your work in progress, let the community know in the [Bilara translators thread](https://discourse.suttacentral.net/t/continuation-of-discussion-for-bilara-users-part-2/20151)
+The SuttaCentral community is here to help! If you are seeking a peer to review your work in progress, let the community know in the [Bilara translators thread](https://discourse.suttacentral.net/t/discussion-for-bilara-users/23803)
 ### Publishing translations
 *Note: The `PUBLISH` button will appear on the home page next to your project as soon as you begin a translation (regardless of the percentage completed).*
 * **Click `PUBLISH` when your work has been peer-reviewed, or you are satisfied it is completed**
