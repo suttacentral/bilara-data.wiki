@@ -3,9 +3,7 @@ _Guide for SuttaCentral translators using the Bilara translation app_
 ### Style guide
 Before beginning translation, please read the [SuttaCentral translation style guide](https://github.com/suttacentral/bilara-data/wiki/SuttaCentral-translation-style-guide), written by Bhante Sujato. Also read the [Nilakkhana (markdown)](https://github.com/suttacentral/bilara-data/wiki/Nilakkhana-(markdown)-and-inline-HTML-in-bilara-data) guide.
 ### Getting help
-The SuttaCentral community is here to help!
-* If you have general questions (e.g. about the style guide), post them on the [SuttaCentral Discourse Forum](https://discourse.suttacentral.net/)
-* If you are seeking a peer to review your work in progress, or require assistance with Bilara, let the community know in the [Bilara translators thread](https://discourse.suttacentral.net/t/discussion-for-bilara-users/23803)
+The SuttaCentral community is here to help! If you have any general questions, or require assistance with Bilara, or you are seeking a peer to review your work in progress, let the community know in the [Bilara translators thread](https://discourse.suttacentral.net/t/discussion-for-bilara-users/23803)
 ### Project setup
 Once you have contacted SuttaCentral and discussed the texts you wish to translate with Bhante Sujato, a project will be set up for you in Bilara. Next steps:
 * Create a GitHub account (if you already have one proceed to next step)
