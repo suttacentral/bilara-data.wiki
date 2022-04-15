@@ -162,11 +162,15 @@ From here, we hand it over to bilara i/o. If creating a new collection, we need 
 
 https://github.com/suttacentral/bilara-data/tree/unpublished/.scripts/bilara-io/config
 
+- ! make sure the `tsv` file has columns for each header in config, else it will throw an error ! 
+
 Once config is defined, save the file in `.scripts/bilara-io/` and run: 
 
 ```
 ./sheet_import.py sf276.tsv -c
 ```
+
+
 
 This will separate the content types and place them in the correct folders. Ready to translate!
 
