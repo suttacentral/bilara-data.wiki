@@ -28,6 +28,10 @@ Supply the raw json URL and it imports to Google sheets.
 
 Unfortunately it doesn't update, so to do that, click on the first cell where the formula is, cut it, click outside so the data disappears, then paste and run again.
 
+Here's a dummy file I made for testing:
+
+https://docs.google.com/spreadsheets/d/1SfS83_qBmrkRKMg3I-J5FmlYlPFwKOfHibCm5ARW118
+
 
 
  
