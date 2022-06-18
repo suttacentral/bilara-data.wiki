@@ -10,7 +10,7 @@ root_lang_name|The full name of the root_lang_iso code.
 translation_lang_iso|The ISO 639 code of the target language of the translation.
 translation_lang_name|The full name of the translation_lang_iso code.
 source_url|An unambiguous reference to the resource. The URL string identifies the content of the publication.
-author_uid|A unique author identifier used in the source_url. Can be the same as the author_github_handle. Must be lowercase and URL-safe i.e. no diacritics, Chinese characters etc.
+author_uid|A unique author identifier used in the source_url. Can be the same as the author_github_handle. Must be lowercase and URL-safe i.e. no diacritics, Chinese characters etc. The `author_uid` must be recorded in `_author.json` for the name to be displayed on the [suttaplex](https://suttacentral.net/kn?view=normal)
 author_name|The full name of the author.
 author_github_handle|The author’s GitHub handle is used to manage Bilara workflows. Preferably similar to author's name or author_uid.
 text_uid|The unique text identifier as used on SuttaCentral e.g. an, dn, dn, sn, dhp, thig, thag etc. A Bilara project corresponds approximately with a ‘book’.
