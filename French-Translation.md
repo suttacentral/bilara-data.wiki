@@ -28,6 +28,7 @@ Realized One: Réalisé (Noé)
 - https://suttacentral.net/languages/fr?lang=fr
 - http://www.buddha-vacana.org/fr/
 - https://www.buddha-vacana.org/fr/gloss.html Glossaire
+- https://www.dhammadana.org/pali/index.htm Glossaire
 - http://www.canonpali.org/
 - http://www.dhammadelaforet.org/list/sutta.html
 - http://www.refugebouddhique.com/suttras/test-sutta.html
