@@ -1,0 +1,33 @@
+# Introduction
+
+Cette page sert de documentation pour les traducteurs Bilara français.
+
+## Glossaire 
+
+https://www.deepl.com/docs-api/managing-glossaries/
+
+```
+astute: avisé
+cluster: groupe
+eightold path: sentier octuple
+fool: sot
+mendicant: moine
+mendicants: moines
+nuns: nonnes
+retinue: cour
+Realized One: Être Accomplit (Cittadhammo)
+Realized One: Réalisé (Noé)
+
+```
+
+## Notes
+
+De Noé :
+
+> In short, my translation focus is on:
+
+> Site and interface: ultimately having every single part of the site available in French, starting with the most accessed pages. By the way, [@sujato](https://discourse.suttacentral.net/u/sujato) [@carmi](https://discourse.suttacentral.net/u/carmi), do we have any stats on this? I went with “guessing” so far :slight_smile: .
+> Suttas and their blurbs: I follow the list of suttas [In the Buddha’s Words](https://discourse.suttacentral.net/t/in-the-buddha-s-words/29) by Bhikkhu Bodhi to start somewhere.
+> I also use DeepL. After reviewing/correcting the translation in Deep L, I transfer the text to [VSC 1](https://code.visualstudio.com/) to correct some punctuation marks in bulk: « » instead of " ", and ’ or ‹ › instead of ' because Unicodes are required and I chose « » instead of " " because it is more “français littéraire”. Also some other punctuation marks need to be provided as unicodes, [@carmi](https://discourse.suttacentral.net/u/carmi) kindly provided this [link 1](https://unicode-table.com/en/sets/punctuation-marks/) as a reference.
+
+> As I am “trying” to learn a bit of Pāli (with OCBS), I created a Swiss-French & Pāli keyboard which is based on the Swiss-French QWERTZ layout to which I added the Pāli diacritics, and the Unicode punctuations. If this can be of any help, you can access the folder with the keyboard mapping pictures and installation file [here 1](https://drive.google.com/drive/folders/1ov922rWiHdtN-ksD9fPbJ2NpLm-v85B0?usp=sharing).
