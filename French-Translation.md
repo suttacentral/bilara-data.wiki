@@ -19,7 +19,19 @@ Realized One: Être Accomplit (Cittadhammo)
 Realized One: Réalisé (Noé)
 
 ```
-https://www.buddha-vacana.org/fr/gloss.html
+
+## Ressources 
+
+- https://discourse.suttacentral.net/tag/french contient des nouvelles traductions francophones
+- https://github.com/suttacentral/bilara une app d'aide à la traduction du Canon Pali nommée Bilara
+- https://www.audiosutta.org/ produit des enregistrement audio des suttas (voir audiosutta )
+- https://suttacentral.net/languages/fr?lang=fr
+- http://www.buddha-vacana.org/fr/
+- https://www.buddha-vacana.org/fr/gloss.html Glossaire
+- http://www.canonpali.org/
+- http://www.dhammadelaforet.org/list/sutta.html
+- http://www.refugebouddhique.com/suttras/test-sutta.html
+- https://heartdhamma.love/Sutta-Collection/souttas-en-francais/
 
 ## Notes
 
