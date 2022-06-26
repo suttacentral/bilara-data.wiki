@@ -2,6 +2,22 @@
 
 Cette page sert de documentation pour les traducteurs Bilara français.
 
+## Style
+
+Tiré de https://github.com/suttacentral/bilara-data/wiki/SuttaCentral-translation-style-guide
+
+- Lorsque vous effectuez une traduction idiomatique, **demandez-vous si cela ressemble à ce qu'un francophone de souche aurait pu dire**. Essayez d'éviter d'utiliser des termes inhabituels ou spécifiques au bouddhisme, en particulier lorsqu'il s'agit de rendre des termes techniques du français (ex : formation volitionnelle mentale). N'oubliez pas que les traductions anglaises existante ont évolué au cours de plus d'un siècle de travail, de recherche et de discussion, mais qu'elles présentent encore de nombreux points à améliorer.
+
+- **Cohérence**
+- **Lisibilité** : La lisibilité est la facilité avec laquelle un lecteur peut comprendre un texte écrit.
+   - Simplifiez le vocabulaire.
+   - Utilisez des phrases courtes.
+   - Mettez le sens principal d'une phrase au début, surtout dans le cas de phrases plus longues.
+   - Évitez les usages obscurs ou trop familiers.
+   - Faites attention à la ponctuation.
+   - Lisez le texte à haute voix pour voir s'il est fluide.
+- **Exactitude**
+
 ## Glossaire 
 
 https://www.deepl.com/docs-api/managing-glossaries/
