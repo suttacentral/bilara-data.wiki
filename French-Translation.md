@@ -19,6 +19,7 @@ Realized One: Être Accomplit (Cittadhammo)
 Realized One: Réalisé (Noé)
 
 ```
+https://www.buddha-vacana.org/fr/gloss.html
 
 ## Notes
 
