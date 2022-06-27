@@ -36,6 +36,91 @@ Realized One: Être Accomplit (Cittadhammo)
 Realized One: Réalisé (Noé)
 
 ```
+## Termes posant des difficultés (en construction)
+| Pali          | Sujato                                                                               | French                  |
+|---------------|--------------------------------------------------------------------------------------|-------------------------|
+| arahant       | perfected one                                                                        | Title                   |
+| ariya         | noble one                                                                            | Title                   |
+| anāgāmī       | non-returner                                                                         | Title                   |
+| ātāpī         | keen                                                                                 | Title                   |
+| āsava         | defilement                                                                           | Title                   |
+| upāsaka       | layman                                                                               | Title                   |
+| upāsikā       | laywoman                                                                             | Title                   |
+| ekaggatā      | unification                                                                          | Title                   |
+| kamma         | deed, act                                                                            | Title                   |
+| kasiṇa        | universal                                                                            | Title                   |
+| kusala        | skillful                                                                             | Title                   |
+| kilesa        | corruption                                                                           | Title                   |
+| khandha       | aggregate                                                                            | Title                   |
+| citta         | mind                                                                                 | Title                   |
+| cetanā        | intention                                                                            | Title                   |
+| ceto          | mind, heart                                                                          | Title                   |
+| chanda        | desire                                                                               | Title                   |
+| jhāna         | absorption, meditation                                                               | Title                   |
+| taṇhā         | craving                                                                              | Title                   |
+| tathāgata     | Realized One                                                                         | Title                   |
+| dāna          | act of giving, gift                                                                  | Title                   |
+| diṭṭhi        | view                                                                                 | Title                   |
+| dukkha        | suffering, pain                                                                      | Title                   |
+| deva          | god                                                                                  | être céleste            |
+| devatā        | view                                                                                 | Title                   |
+| dhamma        | teaching, thing, phenomena, <br>thoughts, qualities, principle, law                  | Title                   |
+| dhammapada    | basic principle                                                                      | Title                   |
+| dhammika      | principled, legitimate                                                               | juste, vertueux         |
+| nāga          | dragon, elephant, spiritual giant                                                    | Title                   |
+| nāma          | name (both literally and as a <br>collective term for the basic cognitive functions) | Title.                  |
+| nāmarūpa      | name-and-form                                                                        | Title                   |
+| nibbāna       | extinguishment                                                                       | Title                   |
+| nibbidā       | disillusionment                                                                      | Title                   |
+| nirodha       | cessation                                                                            | Title                   |
+| paññā         | wisdom                                                                               | Title                   |
+| passaddhi     | tranquillity                                                                         | Title                   |
+| pīti          | rapture                                                                              | Title                   |
+| pema          | ! love, fondness                                                                     |                         |
+| buddha        | awakened one                                                                         | Title                   |
+| bodhisatta    | one intent on awakening                                                              | Title                   |
+| brahmā        | Brahmā                                                                               | Title                   |
+| bhagavā       | the Buddha, the Blessed One                                                          | Title                   |
+| bhava         | [continued] existence, <br>[state of] existence, life                                | Title                   |
+| bhikkhu       | mendicant, monk                                                                      | Title                   |
+| bhikkhunī     | nun                                                                                  | Title                   |
+| magga         | path                                                                                 | Title                   |
+| manasikāra    | attention                                                                            | Title                   |
+| mano          | mind, mental                                                                         | Title                   |
+| māna          | conceit                                                                              | Title                   |
+| mutti         | release                                                                              | Title                   |
+| mettā         | ! love                                                                               | Title                   |
+| yakkha        | spirit                                                                               | Title                   |
+| yathābhūtaṃ   | truly                                                                                | Title                   |
+| rāga          | greed, lust, desire                                                                  | Title                   |
+| rūpa          | form [i.e., materiality],<br> sight                                                  | Title                   |
+| lobha         | greed                                                                                | Title                   |
+| vāyāma        | effort                                                                               | Title                   |
+| vicaya        | investigation                                                                        | Title                   |
+| vitakka       | considering, keeping the mind connected                                              | Title                   |
+| vinaya        | training, removal [of lust, etc.], <br>texts on monastic training                    | discipline, Maîtrise de |
+| vimutti       | freedom                                                                              | libération              |
+| vimokkha      | liberation                                                                           | émancipation            |
+| virāga        | dispassion, fading away                                                              | Title                   |
+| viveka        | seclusion                                                                            | isolement, solitude     |
+| vihiṃsā       | cruelty                                                                              | Title                   |
+| veramaṇī      | refrain                                                                              | Title                   |
+| saṃyoga       | fetter, attachment                                                                   | Title                   |
+| saṃyojana     | fetter                                                                               | Title                   |
+| saṃvara       | sense of] urgency, awe, <br>moved to act, inspiration                                | Title                   |
+| saṃsāra       | transmigration                                                                       | Title                   |
+| sakadāgāmī    | once-returner                                                                        | Title                   |
+| sakkāyadiṭṭhi | identity view                                                                        | Title                   |
+| saṅkappa      | thought, intention                                                                   | Title                   |
+| saṅkhāra      | choice, condition, <br>active [effort]                                               | Title                   |
+| sati          | mindfulness                                                                          | Title                   |
+| suññatā       | emptiness                                                                            | Title                   |
+| sotāpatti     | stream-entry                                                                         | Title                   |
+| sotāpanna     | stream-enterer                                                                       | Title                   |
+| sukha         | happiness, pleasure,<br> pleasant [feeling], bliss                                   | Title                   |
+| somanassa     | happiness                                                                            | Title                   |
+
+
 
 ## Ressources 
 
