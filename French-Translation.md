@@ -20,7 +20,8 @@ Tiré de https://github.com/suttacentral/bilara-data/wiki/SuttaCentral-translati
 
 ## Glossaire 
 
-https://www.deepl.com/docs-api/managing-glossaries/
+- [Pali vs Bhikkhu Bodhi vs Bhante Sujato](https://discourse.suttacentral.net/t/pali-glossary-for-bhikkhus-bodhi-and-sujato/12008)
+- [DeepL API](https://www.deepl.com/docs-api/managing-glossaries/)
 
 ```
 astute: avisé
