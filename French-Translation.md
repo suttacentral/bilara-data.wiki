@@ -39,7 +39,7 @@ Realized One: Réalisé (Noé)
 ## Termes posant des difficultés (en construction)
 | Pali          | Sujato                                                                               | French                  |
 |---------------|--------------------------------------------------------------------------------------|-------------------------|
-| arahant       | perfected one                                                                        | Title                   |
+| arahant       | perfected one                                                                        | Être Parfait                   |
 | ariya         | noble one                                                                            | être noble                   |
 | anāgāmī       | non-returner                                                                         | sans-retour (celui qui ne revient pas)          |
 | ātāpī         | keen                                                                                 | diligent                   |
@@ -60,7 +60,7 @@ Realized One: Réalisé (Noé)
 | taṇhā         | craving                                                                              | soif, desire ardent                   |
 | tathāgata     | Realized One                                                                         | Être Accomplit                   |
 | dāna          | act of giving, gift                                                                  | don                   |
-| diṭṭhi        | view                                                                                 | vue ?, (opinion)                   |
+| diṭṭhi        | view                                                                                 | vue                  |
 | dukkha        | suffering, pain                                                                      | souffrance, douleur                 |
 | deva          | god                                                                                  | être céleste, dieu           |
 | devatā        | ?                                                                                 | ?                   |
@@ -71,7 +71,7 @@ Realized One: Réalisé (Noé)
 | nāma          | name (both literally and as a <br>collective term for the basic cognitive functions) | nom ?.                  |
 | nāmarūpa      | name-and-form                                                                        | nom-et-forme                   |
 | nibbāna       | extinguishment                                                                       | extinction                   |
-| nibbidā       | disillusionment                                                                      | désillusionnement                    |
+| nibbidā       | disillusionment                                                                      | désenchantement, désillusionnement                    |
 | nirodha       | cessation                                                                            | cessation                   |
 | paññā         | wisdom                                                                               | sagesse, discernement                    |
 | passaddhi     | tranquillity                                                                         | tranquillité                   |
