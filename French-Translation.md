@@ -8,7 +8,7 @@ Tiré de [Translation Style Guide](https://github.com/suttacentral/bilara-data/w
 
 - Lorsque vous effectuez une traduction idiomatique, **demandez-vous si cela ressemble à ce qu'un francophone de souche aurait pu dire**. Essayez d'éviter d'utiliser des termes inhabituels ou spécifiques au bouddhisme, en particulier lorsqu'il s'agit de rendre des termes techniques du français (ex : formation volitionnelle mentale). N'oubliez pas que les traductions anglaises existante ont évolué au cours de plus d'un siècle de travail, de recherche et de discussion, mais qu'elles présentent encore de nombreux points à améliorer.
 
-- **Cohérence**
+- **Cohérence** : il faut traduire le pali de manière la plus systématique et cohérente possible. Se référer au glossaire commun pour utiliser les bon termes. Certains termes pali sont très proches en signification, mais pour le lecteur francophone, il faut qu’il puisse identifier au travers du français quel mot pali est utilisé. 
 - **Lisibilité** : La lisibilité est la facilité avec laquelle un lecteur peut comprendre un texte écrit.
    - Simplifiez le vocabulaire.
    - Utilisez des phrases courtes.
@@ -90,7 +90,7 @@ Realized One: Réalisé (Noé)
 | māna          | conceit                                                                              | orgueil                   |
 | mutti         | release                                                                              | ! libération                   |
 | mettā         | ! love                                                                               | amour bienveillant                   |
-| yakkha        | spirit                                                                               | spectrw                    |
+| yakkha        | spirit                                                                               | spectre                    |
 | yathābhūtaṃ   | truly                                                                                | réellement                   |
 | rāga          | greed, lust, desire                                                                  | avidité, passion                   |
 | rūpa          | form [i.e., materiality],<br> sight                                                  | forme                   |
