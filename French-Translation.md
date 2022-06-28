@@ -63,89 +63,92 @@ Realized One: Réalisé (Noé)
 
 ```
 ## Termes posant des difficultés (en construction)
-| Pali          | Sujato                                                                               | French                                                   |
-|---------------|--------------------------------------------------------------------------------------|----------------------------------------------------------|
-| arahant       | perfected one                                                                        | Être Parfait                                             |
-| ariya         | noble one                                                                            | être noble                                               |
-| anāgāmī       | non-returner                                                                         | sans-retour (celui qui ne revient pas)                   |
-| ātāpī         | keen                                                                                 | diligent                                                 |
-| āsava         | defilement                                                                           | impureté                                                 |
-| upāsaka       | layman                                                                               | laïc                                                     |
-| upāsika       | laywoman                                                                             | laïque                                                   |
-| ekaggatā      | unification                                                                          | unification                                              |
-| kamma         | deed, act                                                                            | acte, action                                             |
-| kasiṇa        | universal                                                                            | ???                                                      |
-| kusala        | skillful                                                                             | habile                                                   |
-| kilesa        | corruption                                                                           | souillures, corruptions                                  |
-| khandha       | aggregate                                                                            | agrégat                                                  |
-| citta         | mind                                                                                 | esprit                                                   |
-| cetanā        | intention                                                                            | intention                                                |
-| ceto          | mind, heart                                                                          | esprit, cœur                                             |
-| chanda        | desire                                                                               | desire                                                   |
-| jhāna         | absorption, meditation                                                               | absorption, méditation                                   |
-| taṇhā         | craving                                                                              | soif, desire ardent                                      |
-| tathāgata     | Realized One                                                                         | Être Accomplit                                           |
-| dāna          | act of giving, gift                                                                  | don                                                      |
-| diṭṭhi        | view                                                                                 | vue                                                      |
-| dukkha        | suffering, pain                                                                      | souffrance, douleur                                      |
-| deva          | god                                                                                  | être céleste, dieu                                       |
-| devatā        | ?                                                                                    | ?                                                        |
+| Pali          | Sujato                                                                           | French                                                   |
+| ------------- | -------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| arahant       | perfected one                                                                    | Être Parfait                                             |
+| ariya         | noble one                                                                        | être noble                                               |
+| anāgāmī       | non-returner                                                                     | sans-retour (celui qui ne revient pas)                   |
+| ātāpī         | keen                                                                             | diligent                                                 |
+| āsava         | defilement                                                                       | impureté                                                 |
+| upāsaka       | layman                                                                           | laïc                                                     |
+| upāsika       | laywoman                                                                         | laïque                                                   |
+| ekaggatā      | unification                                                                      | unification                                              |
+| kamma         | deed, act                                                                        | acte, action                                             |
+| kasiṇa        | universal                                                                        | ???                                                      |
+| kusala        | skillful                                                                         | habile                                                   |
+| kilesa        | corruption                                                                       | souillures, corruptions                                  |
+| khandha       | aggregate                                                                        | agrégat                                                  |
+| citta         | mind                                                                             | esprit                                                   |
+| cetanā        | intention                                                                        | intention                                                |
+| ceto          | mind, heart                                                                      | esprit, cœur                                             |
+| chanda        | desire                                                                           | desire                                                   |
+| jhāna         | absorption, meditation                                                           | absorption, méditation                                   |
+| taṇhā         | craving                                                                          | soif, desire ardent                                      |
+| tathāgata     | Realized One                                                                     | Être Accomplit                                           |
+| dāna          | act of giving, gift                                                              | don                                                      |
+| diṭṭhi        | view                                                                             | vue                                                      |
+| dukkha        | suffering, pain                                                                  | souffrance, douleur                                      |
+| deva          | god                                                                              | être céleste, dieu                                       |
+| devatā        | ?                                                                                | ?                                                        |
 | dhamma        | teaching, thing, phenomena, thoughts, qualities, principle, law                  | enseignement, chose, phénomène, qualités , principe, loi |
-| dhammapada    | basic principle                                                                      | ?                                                        |
-| dhammika      | principled, legitimate                                                               | juste, vertueux, légitime                                |
-| nāga          | dragon, elephant, spiritual giant                                                    | dragon, éléphant, géant                                  |
-| nāma          | name (both literally and as a collective term for the basic cognitive functions) | nom ?                                                    |
-| nāmarūpa      | name-and-form                                                                        | nom-et-forme                                             |
-| nibbāna       | extinguishment                                                                       | extinction                                               |
-| nibbidā       | disillusionment                                                                      | désenchantement, désillusionnement                       |
-| nirodha       | cessation                                                                            | cessation                                                |
-| paññā         | wisdom                                                                               | sagesse, discernement                                    |
-| passaddhi     | tranquillity                                                                         | tranquillité                                             |
-| pīti          | rapture                                                                              | exaltation, (béatitude), joie                            |
-| pema          | ! love, fondness                                                                     | amour                                                    |
-| buddha        | awakened one                                                                         | l’Éveillé                                                |
-| bodhisatta    | one intent on awakening                                                              | celui ayant l’intention de l’éveil                       |
-| brahmā        | Brahmā                                                                               | Brahmā                                                   |
-| bhagavā       | the Buddha, the Blessed One                                                          | Le Bouddha, le Sublime (le Fortuné, le Béni du ciel)     |
+| dhammapada    | basic principle                                                                  | ?                                                        |
+| dhammika      | principled, legitimate                                                           | juste, vertueux, légitime                                |
+| nāga          | dragon, elephant, spiritual giant                                                | dragon, éléphant, géant                                  |
+| nāma          | name [both literally and as a collective term for the basic cognitive functions] | nom ?                                                    |
+| nāmarūpa      | name-and-form                                                                    | nom-et-forme                                             |
+| nibbāna       | extinguishment                                                                   | extinction                                               |
+| nibbidā       | disillusionment                                                                  | désenchantement, désillusionnement                       |
+| nirodha       | cessation                                                                        | cessation                                                |
+| paññā         | wisdom                                                                           | sagesse, discernement                                    |
+| passaddhi     | tranquillity                                                                     | tranquillité                                             |
+| pīti          | rapture                                                                          | exaltation, (béatitude), joie                            |
+| pema          | ! love, fondness                                                                 | amour                                                    |
+| buddha        | awakened one                                                                     | l’Éveillé                                                |
+| bodhisatta    | one intent on awakening                                                          | celui ayant l’intention de l’éveil                       |
+| brahmā        | Brahmā                                                                           | Brahmā                                                   |
+| bhagavā       | the Buddha, the Blessed One                                                      | Le Bouddha, le Sublime (le Fortuné, le Béni du ciel)     |
 | bhava         | [continued] existence, [state of] existence, life                                | existence, vie                                           |
-| bhikkhu       | mendicant, monk                                                                      | moine                                                    |
-| bhikkhunī     | nun                                                                                  | nonne                                                    |
-| magga         | path                                                                                 | sentier                                                  |
-| manasikāra    | attention                                                                            | attention                                                |
-| mano          | mind, mental                                                                         | ! esprit, mental                                         |
-| māna          | conceit                                                                              | orgueil                                                  |
-| mutti         | release                                                                              | ! libération                                             |
-| mettā         | ! love                                                                               | amour bienveillant                                       |
-| yakkha        | spirit                                                                               | spectre                                                  |
-| yathābhūtaṃ   | truly                                                                                | réellement                                               |
-| rāga          | greed, lust, desire                                                                  | avidité, passion                                         |
+| bhikkhu       | mendicant, monk                                                                  | moine                                                    |
+| bhikkhunī     | nun                                                                              | nonne                                                    |
+| magga         | path                                                                             | sentier                                                  |
+| manasikāra    | attention                                                                        | attention                                                |
+| mano          | mind, mental                                                                     | ! esprit, mental                                         |
+| māna          | conceit                                                                          | orgueil                                                  |
+| mutti         | release                                                                          | ! libération                                             |
+| mettā         | ! love                                                                           | amour bienveillant                                       |
+| yakkha        | spirit                                                                           | spectre                                                  |
+| yathābhūtaṃ   | truly                                                                            | réellement                                               |
+| rāga          | greed, lust, desire                                                              | avidité, passion                                         |
 | rūpa          | form [i.e., materiality], sight                                                  | forme                                                    |
-| lobha         | greed                                                                                | avidité                                                  |
-| vāyāma        | effort                                                                               | effort                                                   |
-| vicaya        | investigation                                                                        | investigation                                            |
-| vitakka       | considering, keeping the mind connected                                              | considérer ? pense, réfléchir                            |
+| lobha         | greed                                                                            | avidité                                                  |
+| vāyāma        | effort                                                                           | effort                                                   |
+| vicaya        | investigation                                                                    | investigation                                            |
+| vitakka       | considering, keeping the mind connected                                          | considérer ? pense, réfléchir                            |
 | vinaya        | training, removal [of lust, etc.], texts on monastic training                    | discipline, maîtrise de                                  |
-| vimutti       | freedom                                                                              | ! libération                                             |
-| vimokkha      | liberation                                                                           | ! émancipation                                           |
-| virāga        | dispassion, fading away                                                              | détachement, (désintérêt)                                |
-| viveka        | seclusion                                                                            | isolement, solitude                                      |
-| vihiṃsā       | cruelty                                                                              | cruauté                                                  |
-| veramaṇī      | refrain                                                                              | restreindre                                              |
-| saṃyoga       | fetter, attachment                                                                   | entrave                                                  |
-| saṃyojana     | fetter                                                                               | entrave                                                  |
-| saṃvara       | sense of] urgency, awe, moved to act, inspiration                                | urgence                                                  |
-| saṃsāra       | transmigration                                                                       | transmigration                                           |
-| sakadāgāmī    | once-returner                                                                        | sans-retour ? (celui qui ne revient pas)                 |
-| sakkāyadiṭṭhi | identity view                                                                        | croyance au Soi ? Vue du Soi                             |
-| saṅkappa      | thought, intention                                                                   | pensée, intention                                        |
+| vimutti       | freedom                                                                          | ! libération                                             |
+| vimokkha      | liberation                                                                       | ! émancipation                                           |
+| virāga        | dispassion, fading away                                                          | détachement, (désintérêt)                                |
+| viveka        | seclusion                                                                        | isolement, solitude                                      |
+| vihiṃsā       | cruelty                                                                          | cruauté                                                  |
+| veramaṇī      | refrain                                                                          | restreindre                                              |
+| saṃyoga       | fetter, attachment                                                               | entrave                                                  |
+| saṃyojana     | fetter                                                                           | entrave                                                  |
+| saṃvara       | [sense of] urgency, awe, moved to act, inspiration                               | urgence                                                  |
+| saṃsāra       | transmigration                                                                   | transmigration                                           |
+| saddhā        | faith                                                                            | foi, (conviction)                                        |
+| samatha       | serenity, stilling [of activities]                                               | sérénité, (calme)                                        |
+| sammā         | right                                                                            | juste                                                    |
+| samādhi       | immertion                                                                        | méditation ?                                             |
+| sambojjhaṅga  | awakening factor                                                                 | facteur d'éveil                                          |
+| sakadāgāmī    | once-returner                                                                    | sans-retour ? (celui qui ne revient pas)                 |
+| sakkāyadiṭṭhi | identity view                                                                    | croyance au Soi ? Vue du Soi                             |
+| saṅkappa      | thought, intention                                                               | pensée, intention                                        |
 | saṅkhāra      | choice, condition, active [effort]                                               | decision, condition, construction mentale                |
-| sati          | mindfulness                                                                          | présence, attention, vigilance, pleine conscience        |
-| suññatā       | emptiness                                                                            | vacuité                                                  |
-| sotāpatti     | stream-entry                                                                         | celui qui est entré dans le courant                      |
-| sotāpanna     | stream-enterer                                                                       | Title                                                    |
+| sati          | mindfulness                                                                      | présence, attention, vigilance, pleine conscience        |
+| suññatā       | emptiness                                                                        | vacuité                                                  |
+| sotāpatti     | stream-entry                                                                     | celui qui est entré dans le courant                      |
+| sotāpanna     | stream-enterer                                                                   | Title                                                    |
 | sukha         | happiness, pleasure, pleasant [feeling], bliss                                   | bonheur, plaisir                                         |
-| somanassa     | happiness                                                                            | plaisir                                                  |
-
-
+| somanassa     | happiness                                                                        | plaisir                                                  |
 
 
