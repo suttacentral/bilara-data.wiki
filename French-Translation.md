@@ -32,7 +32,7 @@ Tiré de [Translation Style Guide](https://github.com/suttacentral/bilara-data/w
 - http://www.refugebouddhique.com/suttras/test-sutta.html
 - https://heartdhamma.love/Sutta-Collection/souttas-en-francais/
 
-## Notes
+## Méthode de travail
 
 De Noé :
 
@@ -63,6 +63,9 @@ Realized One: Réalisé (Noé)
 
 ```
 ## Termes posant des difficultés (en construction)
+
+copier l'élément HTML et modifier le ici https://truben.no/table/
+
 | Pali          | Sujato                                                                           | French                                                   |
 | ------------- | -------------------------------------------------------------------------------- | -------------------------------------------------------- |
 | arahant       | perfected one                                                                    | Être Parfait                                             |
