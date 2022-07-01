@@ -53,7 +53,7 @@ De Noé :
 
 ## Glossaire
 
-Tous les traducteurs de l'équipe devraient utiliser les mêmes termes français pour désigner les termes pali. Ainsi respectant un **glossaire commun** (ci-dessou), les traductions sont homogénéisées et le lecteur pourra reconnaitre les termes clés pali par leur identifiant français, parmi toutes les traductions.
+Tous les traducteurs de l'équipe devraient utiliser les mêmes termes français pour désigner les termes pali. Ainsi respectant un **glossaire commun** (ci-dessous), les traductions sont homogénéisées et le lecteur pourra reconnaitre les termes clés pali par leur identifiant français, parmi toutes les traductions.
 
 Il est également important de choisir un mot français unique correspondant à un mot pali unique. Ainsi, la traduction conservera les nuances des différents termes pali. Le choix des mots français peut faire l'objet de débats et discussions entre les traducteur et peut évoluer avec le temps, il faudra alors s'assurer de faire les changements appropriés dans les traductions déjà effectuées (find and replace). 
 
