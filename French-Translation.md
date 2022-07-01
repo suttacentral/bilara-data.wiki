@@ -80,7 +80,7 @@ Realized One: Être Accomplit (Cittadhammo)
 Realized One: Réalisé (Noé)
 
 ```
-##3 Glossaire commun (en construction)
+### Glossaire commun (en construction)
 
 [**Tableau Google Spreadsheet**](https://docs.google.com/spreadsheets/d/1RSN0d5WCVxvB6FRTzsguHTNvkzzjKhohS9iPq38fyqc/edit?usp=sharing)
 
