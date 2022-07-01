@@ -4,7 +4,7 @@ Cette page sert de documentation pour les traducteurs Bilara français.
 
 ## Méthode de travail
 
-Tiré de [Translation Style Guide](https://github.com/suttacentral/bilara-data/wiki/SuttaCentral-translation-style-guide)
+Tiré en partie de [Translation Style Guide](https://github.com/suttacentral/bilara-data/wiki/SuttaCentral-translation-style-guide)
 
 - Lorsque vous effectuez une traduction idiomatique, **demandez-vous si cela ressemble à ce qu'un francophone de souche aurait pu dire**. Essayez d'éviter d'utiliser des termes inhabituels ou spécifiques au bouddhisme, en particulier lorsqu'il s'agit de rendre des termes techniques du français (ex : formation volitionnelle mentale). N'oubliez pas que les traductions anglaises existante ont évolué au cours de plus d'un siècle de travail, de recherche et de discussion, mais qu'elles présentent encore de nombreux points à améliorer.
 
@@ -18,7 +18,9 @@ Tiré de [Translation Style Guide](https://github.com/suttacentral/bilara-data/w
    - Lisez le texte à haute voix pour voir s'il est fluide.
 - **Exactitude**
 
-## Ressources 
+## Ressources
+
+### Digitales
 
 - https://discourse.suttacentral.net/tag/french contient des nouvelles traductions francophones
 - https://github.com/suttacentral/bilara une app d'aide à la traduction du Canon Pali nommée Bilara
@@ -32,6 +34,11 @@ Tiré de [Translation Style Guide](https://github.com/suttacentral/bilara-data/w
 - http://www.refugebouddhique.com/suttras/test-sutta.html
 - https://heartdhamma.love/Sutta-Collection/souttas-en-francais/
 
+### Livres
+
+- [Dictionnaire pali-français du bouddhisme originel](https://www.fr.fnac.ch/a284760/Michel-Henri-Dufour-Dictionnaire-pali-francais-du-bouddhisme-originel)
+- [Vocabulaire : Pali - Français des termes bouddhiques](https://www.amazon.fr/Vocabulaire-Pali-Fran%C3%A7ais-termes-bouddhiques/dp/2850001686/ref=sr_1_1?qid=1656589483&refinements=p_27%3ANyanatiloka&s=books&sr=1-1&text=Nyanatiloka)
+
 ## Méthode de travail
 
 De Noé :
@@ -44,10 +51,21 @@ De Noé :
 
 > As I am “trying” to learn a bit of Pāli (with OCBS), I created a Swiss-French & Pāli keyboard which is based on the Swiss-French QWERTZ layout to which I added the Pāli diacritics, and the Unicode punctuations. If this can be of any help, you can access the folder with the keyboard mapping pictures and installation file [here 1](https://drive.google.com/drive/folders/1ov922rWiHdtN-ksD9fPbJ2NpLm-v85B0?usp=sharing).
 
-## Glossaire 
+## Glossaire
+
+Tous les traducteurs de l'équipe devraient utiliser les mêmes termes français pour désigner les termes pali. Ainsi respectant un **glossaire commun** (ci-dessou), les traductions sont homogénéisées et le lecteur pourra reconnaitre les termes clés pali par leur identifiant français, parmi toutes les traductions.
+
+Il est également important de choisir un mot français unique correspondant à un mot pali unique. Ainsi, la traduction conservera les nuances des différents termes pali. Le choix des mots français peut faire l'objet de débats et discussions entre les traducteur et peut évoluer avec le temps, il faudra alors s'assurer de faire les changements appropriés dans les traductions déjà effectuées (find and replace). 
+
+Le glossaire commun anglais-français peut être inséré dans DeepL et ainsi assurer cette cohérence dans la traduction. 
+
+### Liens
 
 - [Pali vs Bhikkhu Bodhi vs Bhante Sujato](https://discourse.suttacentral.net/t/pali-glossary-for-bhikkhus-bodhi-and-sujato/12008)
 - [DeepL API](https://www.deepl.com/docs-api/managing-glossaries/)
+- https://truben.no/table/
+
+### DeepL
 
 ```
 astute: avisé
@@ -62,9 +80,11 @@ Realized One: Être Accomplit (Cittadhammo)
 Realized One: Réalisé (Noé)
 
 ```
-## Termes posant des difficultés (en construction)
+##3 Glossaire commun (en construction)
 
-copier l'élément HTML et modifier le ici https://truben.no/table/
+[**Tableau Google Spreadsheet**](https://docs.google.com/spreadsheets/d/1RSN0d5WCVxvB6FRTzsguHTNvkzzjKhohS9iPq38fyqc/edit?usp=sharing)
+
+Le tableau ci-dessous est une copie du tableau google.
 
 | Pali          | Sujato                                                                           | French                                                   |
 | ------------- | -------------------------------------------------------------------------------- | -------------------------------------------------------- |
