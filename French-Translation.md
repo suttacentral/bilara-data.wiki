@@ -8,7 +8,7 @@ Tiré en partie de [Translation Style Guide](https://github.com/suttacentral/bil
 
 - Lorsque vous effectuez une traduction idiomatique, **demandez-vous si cela ressemble à ce qu'un francophone de souche aurait pu dire**. Essayez d'éviter d'utiliser des termes inhabituels ou spécifiques au bouddhisme, en particulier lorsqu'il s'agit de rendre des termes techniques du français (ex : formation volitionnelle mentale). N'oubliez pas que les traductions anglaises existante ont évolué au cours de plus d'un siècle de travail, de recherche et de discussion, mais qu'elles présentent encore de nombreux points à améliorer.
 
-- **Cohérence** : il faut traduire le pali de manière la plus systématique et cohérente possible. Se référer au glossaire commun pour utiliser les bons termes. Certains termes pali sont très proches en signification, mais pour le lecteur francophone, il faut qu’il puisse identifier au travers du français quel mot pali est utilisé. 
+- **Cohérence** (uniformité) : il faut traduire le pali de manière la plus systématique et cohérente possible. Se référer au glossaire commun pour utiliser les bons termes. Certains termes pali sont très proches en signification, mais pour le lecteur francophone, il faut qu’il puisse identifier au travers du français quel mot pali est utilisé. 
 - **Lisibilité** : La lisibilité est la facilité avec laquelle un lecteur peut comprendre un texte écrit.
    - Simplifiez le vocabulaire.
    - Utilisez des phrases courtes.
@@ -80,7 +80,11 @@ Realized One: Être Accomplit (Cittadhammo)
 Realized One: Réalisé (Noé)
 
 ```
-### Glossaire commun (en construction)
+### Termes important 
+
+
+
+### Glossaire commun complet (en construction)
 
 [**Tableau Google Spreadsheet**](https://docs.google.com/spreadsheets/d/1RSN0d5WCVxvB6FRTzsguHTNvkzzjKhohS9iPq38fyqc/edit?usp=sharing)
 
