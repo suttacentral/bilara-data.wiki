@@ -80,7 +80,7 @@ Realized One: Être Accomplit (Cittadhammo)
 Realized One: Réalisé (Noé)
 
 ```
-### Termes important 
+### Termes importants
 
 [**Tableau Google Spreadsheet**](https://docs.google.com/spreadsheets/d/1IzvdJNaDSUXYBEUC-wFDpHs2gSPNW4-_evvU11fpF-U/edit?usp=sharing)
 
