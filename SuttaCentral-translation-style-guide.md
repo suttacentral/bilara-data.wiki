@@ -67,7 +67,7 @@ Following are the conventions for English. Conventions for quote marks, dashes, 
 - One space after period.
 - Never use double spaces anywhere.
 - Never input newlines or no-break spaces.
-- No space before .?!:;
+- No space before .?!:; (with the exception for languages such as French)
 - Never use [[square brackets]](https://discourse.suttacentral.net/t/false-precision-and-the-use-of-square-brackets-in-translation/5578) (except for [links](https://github.com/suttacentral/bilara-data/wiki/Nilakkhana-(markdown)-and-inline-HTML-in-bilara-data)).
 - Never use {curly brackets}
 - Use the [Oxford comma](https://en.wikipedia.org/wiki/Serial_comma).
