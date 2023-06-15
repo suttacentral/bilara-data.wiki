@@ -54,8 +54,8 @@ Following are the conventions for English. Conventions for quote marks, dashes, 
 - Use correct punctuation.
 - Always use [Unicode](https://en.wikipedia.org/wiki/Unicode_input). We do not support any non-Unicode text.
 - When writing Ā in Pali, make sure to use the Latin Ā **not** the Greek Ᾱ. They may look the same, but they are different letters.
-- Always use [ellipsis](https://en.wikipedia.org/wiki/Ellipsis#Input) (…), never three dots (...).
-- Ellipsis takes a space on either side ( … ).
+- Always use [ellipsis](https://en.wikipedia.org/wiki/Ellipsis) `…`, never three dots `...`
+- Ellipsis takes a space on either side.
 - Use [dashes](https://en.wikipedia.org/wiki/Dash) correctly:
     - Hyphen joins words (station-master).
     - En-dash indicates range usually of numbers (AN 3.43–7)
@@ -63,7 +63,7 @@ Following are the conventions for English. Conventions for quote marks, dashes, 
 - Dashes never take a space on either side.
 - NEVER USE ALL CAPS. Use capital case as Appropriate.
     - It is trivial for apps to reliably turn Capital Case into ALL CAPS, BUT it is hard or impossible to do the reverse.
-- For double and single quotations, always use “proper curly quote marks” (as appropriate for your language), not "straight quotes".
+- For double and single quotations, always use “proper curly quote marks” [as appropriate for your language](https://op.europa.eu/en/web/eu-vocabularies/formex/physical-specifications/character-encoding/use-of-quotation-marks-in-the-different-languages), not "straight quotes".
 - One space after period.
 - Never use double spaces anywhere.
 - Never input newlines or no-break spaces.
@@ -77,7 +77,7 @@ Following are the conventions for English. Conventions for quote marks, dashes, 
     - `*asterisk*` indicates emphasis (italics).
     - `**double asterisk**` indicates strong emphasis (You probably don’t want to use this.)
     - [Read this carefully for link syntax, especially in comments](https://github.com/suttacentral/bilara-data/wiki/Nilakkhana-(markdown)-and-inline-HTML-in-bilara-data).
-- Never include any artifacts in your translation such as line breaks, Word or other document formatting, HTML, or anything else. Just the text.
+- Never include any artefacts in your translation such as line breaks, Word or other document formatting, HTML, or anything else. Just the text.
 
 ## Comments
 
@@ -115,13 +115,3 @@ As to the style of comments: a comment aims to help the reader understand the te
 - Add cross references.
 - Compare with Chinese or other sources.
 - Read and re-read your comments to make sure they are well-written and clear. Comments should be glanceable; check a fact and move on.
-
-
-
-
-
-|Common questions|How to fix|
-|---|---|
-|How to insert curly double quotes?|Use `alt+0147` for opening quotes and `alt+0148` for closing quotes.<br/>For a list of codes see [https://unicode-table.com/en/alt-codes/](https://unicode-table.com/en/alt-codes/).|
-|How to remove extra whitespace?|Try the following tool [https://www.browserling.com/tools/remove-whitespace](https://www.browserling.com/tools/remove-whitespace).|
-|How to remove newline characters?|Try the following tool [https://www.browserling.com/tools/newlines-to-spaces](https://www.browserling.com/tools/newlines-to-spaces).|
