@@ -54,7 +54,7 @@ Following are the conventions for English. Conventions for quote marks, dashes, 
 - Use correct punctuation.
 - Always use [Unicode](https://en.wikipedia.org/wiki/Unicode_input). We do not support any non-Unicode text.
 - When writing Ā in Pali, make sure to use the Latin Ā **not** the Greek Ᾱ. They may look the same, but they are different letters.
-- Always use [ellipsis](https://en.wikipedia.org/wiki/Ellipsis) `…`, never three dots `...`
+- Always use the [ellipsis Unicode character](https://en.wikipedia.org/wiki/Ellipsis) `…`, never three dots `...`
 - Ellipsis takes a space on either side.
 - Use [dashes](https://en.wikipedia.org/wiki/Dash) correctly:
     - Hyphen joins words (station-master).
