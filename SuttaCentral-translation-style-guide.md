@@ -66,7 +66,7 @@ Following are the conventions for English. Conventions for quote marks, dashes, 
 - For double and single quotations, always use “proper curly quote marks” [as appropriate for your language](https://op.europa.eu/en/web/eu-vocabularies/formex/physical-specifications/character-encoding/use-of-quotation-marks-in-the-different-languages), not "straight quotes".
 - One space after period.
 - Never use double spaces anywhere.
-- Never input newlines or no-break spaces.
+- Never input newlines or no-break spaces (see [this post](https://discourse.suttacentral.net/t/discussion-for-bilara-users/23803/185) on using the `<j>` tag).
 - No space before .?!:; (with the exception for languages such as French)
 - Never use [[square brackets]](https://discourse.suttacentral.net/t/false-precision-and-the-use-of-square-brackets-in-translation/5578) (except for [links](https://github.com/suttacentral/bilara-data/wiki/Nilakkhana-(markdown)-and-inline-HTML-in-bilara-data)).
 - Never use {curly brackets}
