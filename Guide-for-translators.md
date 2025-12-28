@@ -6,7 +6,7 @@ _Guide for SuttaCentral translators using the Bilara translation app_
 Before beginning a translation project, please read the [SuttaCentral translation style guide](https://github.com/suttacentral/bilara-data/wiki/SuttaCentral-translation-style-guide) written by Bhante Sujato. Also read the [Nilakkhana (markdown)](https://github.com/suttacentral/bilara-data/wiki/Nilakkhana-(markdown)-and-inline-HTML-in-bilara-data) guide.
 
 ### Project setup
-Once you've discussed the texts you wish to translate with [Bhante Sujato](https://discourse.suttacentral.net/u/sujato), a project will be set up for you in Bilara by [Carmi](https://discourse.suttacentral.net/u/carmi). The following details will be needed:
+Once you've discussed the texts you wish to translate with [Bhante Sujato](https://discourse.suttacentral.net/u/sujato), a project will be set up for you in Bilara. The following details will be needed:
 1. Your GitHub username
 2. Your full name (for publication details - see [Ready to publish](https://github.com/suttacentral/bilara-data/wiki/Guide-for-translators/_edit#ready-to-publish))
 3. Project type (e.g. a whole sutta project, a Nikāya such as sutta/dn, or a SuttaCentral website project)
