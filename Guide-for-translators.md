@@ -13,7 +13,7 @@ Once you've discussed the texts you wish to translate with [Bhante Sujato](https
 4. The language you'll be translating to
 
 ### Ready to publish
-If you are translating Early Buddhist Texts, we will get in touch with you for your [publication details](https://github.com/suttacentral/bilara-data#publication). These are displayed on SuttaCentral when viewing a translation via the "Info" button. **Note: All translations created in Bilara and supported by SuttaCentral must use the [Creative Commons Public Domain (CC0) licence](https://creativecommons.org/share-your-work/public-domain/cc0/).**
+If you are translating Early Buddhist Texts, we will get in touch with you for your [publication details](https://github.com/suttacentral/bilara-data#publication). These are displayed on SuttaCentral when viewing a translation via the "Info" button. **Note: All translations created in Bilara and supported by SuttaCentral must use the [Creative Commons Public Domain (CC0) license](https://creativecommons.org/share-your-work/public-domain/cc0/).**
 
 Once your translation is published you can keep working on it in Bilara as long as you wish. Many translators do this, publishing updates over time.
 
