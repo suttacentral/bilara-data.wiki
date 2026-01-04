@@ -75,7 +75,7 @@ The SuttaCentral community is here to help! If you are seeking a peer to review 
 
 ### Publishing translations
 *Note: The `PUBLISH` button will appear on the home page next to your project as soon as you begin a translation (regardless of the percentage completed).*
-* **Click `PUBLISH` when your work has been peer-reviewed, or you are satisfied it is completed**
+* Click `PUBLISH`
 * A dialog will be displayed confirming your request to move your translation to the `published` branch of `bilara-data`
 * The SuttaCentral publications manager will do a final check of the publication details before it is accepted and published to SuttaCentral (_Note: The translation will progress through a series of steps. Updates to the website are approximately once a week._)
 
@@ -83,7 +83,7 @@ The SuttaCentral community is here to help! If you are seeking a peer to review 
 
 ### Updating published translations
 *Note: Authors retain access to their projects. The `UPDATE` button will appear on the home page next to your project once new text has been entered and saved.*
-* **Click `UPDATE` when your work has been peer-reviewed, or you are satisfied it is completed**
+* Click `UPDATE`
 * A dialog will be displayed confirming your request to move your translation to the `published` branch of `bilara-data`
 * The SuttaCentral publications manager will do a final check of the publication details before it is accepted and published to SuttaCentral (_Note: The translation will progress through a series of steps. Updates to the website are approximately once a week._)
 
