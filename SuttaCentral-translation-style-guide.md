@@ -1,3 +1,5 @@
+> ⚠️ NOTE: The content of this page has been moved to the documentation category on the forum. Please make changes there. This wiki post should probably be deleted.
+
 A translation should aim to fully communicate the content of the root text in the target language without loss or change in meaning. Translation should be transparent; the translator should disappear. It is not about you or your ideas, but about helping the reader understand the Dhamma. Bearing these ideals in mind, we always strive to make our translations a more perfect expression of the Dhamma.
 
 SuttaCentral encourages and supports the development of different perspectives and approaches to translation. It is not our role to edit or assess the work of any translations in detail. Nevertheless, we have a responsibility to ensure that translators working with us maintain a good standard of quality and reliability.
